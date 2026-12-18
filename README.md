@@ -1,54 +1,50 @@
 # PIXY MDG — Aesthetic Accessories
 
-Showcase site for **Pixy MDG** (Antananarivo, Madagascar): aesthetic lifestyle accessories and Pinduoduo custom orders.
+Site vitrine de **PIXY MDG**, basé à Antananarivo, Madagascar. Le site présente les accessoires disponibles en stock, les commandes personnalisées sur Pinduoduo, les modalités de commande ainsi que les options de livraison et de retrait.
 
-The project codebase is in English. The user-facing interface is in French.
+L'interface destinée aux visiteurs est en français.
 
-## Structure
+## Fonctionnalités
+
+- Présentation de la marque et navigation par sections.
+- Catalogue des articles disponibles immédiatement.
+- Informations sur les commandes Pinduoduo.
+- Modalités de commande, acompte et délais.
+- Informations de livraison et point de retrait.
+- Fenêtre de commande avec message à copier et lien vers Facebook.
+- Mise en page responsive et animations d'apparition au défilement.
+- Logo PIXY utilisé dans l'en-tête et comme favicon.
+
+## Structure du dépôt
 
 ```
-├── index.html
-├── assets/images/
-│   ├── logo.png
-│   ├── product-eventail.jpg
-│   ├── product-collier.jpg
-│   ├── product-pince.jpg
-│   └── product-miroir.jpg
-├── sections/
-│   ├── header.html
-│   ├── hero.html
-│   ├── products.html
-│   ├── pinduoduo.html
-│   ├── terms.html
-│   ├── delivery.html
-│   ├── footer.html
-│   └── modal.html
-├── styles/
-│   ├── base.css
-│   ├── header.css
-│   ├── hero.css
-│   ├── products.css
-│   ├── pinduoduo.css
-│   ├── terms.css
-│   ├── delivery.css
-│   ├── footer.css
-│   └── modal.css
-└── js/
-    └── main.js
+├── index.html           # Page complète : contenu, styles et interactions
+├── README.md
+├── assets/
+│   └── images/
+│       └── logo.png     # Logo PIXY
+├── sections/            # Fichiers de sections conservés dans le dépôt
+└── styles/
+    └── base.css         # Feuille de styles conservée dans le dépôt
 ```
 
-## Stack
+La page actuellement déployée est construite dans `index.html`. Les sections, styles et scripts utilisés par cette page sont intégrés ou chargés depuis ce fichier ; les anciens fichiers séparés du dépôt sont conservés pour préserver la structure existante.
 
-- Semantic HTML5
-- Tailwind CSS (CDN) + section-level custom CSS
-- Lucide Icons
-- Google Fonts (Inter + Playfair Display)
-- Responsive design (including small screens ~320px)
+## Technologies
 
-## Facebook
+- HTML5
+- Tailwind CSS via CDN
+- CSS pour les styles et animations
+- JavaScript natif pour le menu mobile, les animations au défilement et la fenêtre de commande
+- Lucide pour les icônes
+- Google Fonts : Inter et Playfair Display
 
-https://web.facebook.com/pixymdg
+Les ressources Tailwind, Lucide et Google Fonts sont chargées depuis leurs CDN respectifs.
 
-## Deployment
+## Commander
 
-Deployed on Vercel.
+Page Facebook : https://web.facebook.com/pixymdg
+
+## Déploiement
+
+Le site est déployé avec **Vercel**.
