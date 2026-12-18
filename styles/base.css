@@ -1,0 +1,46 @@
+/* Base styles & Tailwind extensions for PIXY MDG */
+:root {
+  --pixy-50: #FCF5F5;
+  --pixy-100: #F7E7E8;
+  --pixy-200: #F1D4D6;
+  --pixy-300: #E7B6B9;
+  --pixy-400: #DB9297;
+  --pixy-500: #CC7379;
+  --pixy-600: #B85960;
+  --pixy-dark: #4A3B3C;
+  --pdd-red: #E02E24;
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+.animate-float { animation: float 4.5s ease-in-out infinite; }
+@keyframes pulseSlow {
+  0%, 100% { transform: scale(1); opacity: 0.45; }
+  50% { transform: scale(1.12); opacity: 0.7; }
+}
+.animate-pulse-slow { animation: pulseSlow 7s ease-in-out infinite; }
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fade-in-up { animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+.delay-150 { animation-delay: 0.15s; opacity: 0; }
+.delay-300 { animation-delay: 0.3s; opacity: 0; }
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s ease-out, transform 0.7s ease-out;
+}
+.reveal.active { opacity: 1; transform: translateY(0); }
+::selection { background-color: var(--pixy-200); color: var(--pixy-dark); }
+body {
+  background-color: var(--pixy-50);
+  color: var(--pixy-dark);
+  font-family: 'Inter', system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+a:focus-visible, button:focus-visible {
+  outline: 2px solid var(--pixy-400);
+  outline-offset: 2px;
+}
