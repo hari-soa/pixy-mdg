@@ -2,45 +2,40 @@
 
 PIXY MDG is a storefront based in Antananarivo, Madagascar. The website showcases products available in local stock, explains how to place custom orders through Pinduoduo, and provides ordering, delivery, and pickup information.
 
-**The customer-facing website is in French.** Source code comments, project documentation, and developer-facing descriptions are written in English.
+The customer-facing interface is in French. Source code, developer-facing text, and project documentation are in English.
 
 ## Features
 
 - Brand landing page and responsive navigation.
 - Product catalogue for items available in Antananarivo.
-- Information and instructions for custom Pinduoduo orders.
+- Instructions for custom Pinduoduo orders.
 - Order terms, deposit requirements, and estimated delivery times.
-- Local delivery and pickup details.
-- Order modal with a pre-filled message that customers can copy and send through Facebook.
-- Responsive layout, hover effects, and scroll/entry animations.
-- PIXY logo used in the site header and browser favicon.
+- Local delivery and pickup information.
+- Order modal with a pre-filled message customers can copy and send through Facebook.
+- Responsive layouts, hover effects, and scroll animations.
+- PIXY logo used in the header and as the browser favicon.
 
 ## Repository structure
 
 ```
 .
-├── index.html              # Main page, including page content, styles, and interactions
-├── README.md               # Project documentation
-├── assets/
-│   └── images/
-│       └── logo.png        # PIXY brand logo and favicon
-├── sections/               # Reference section files retained in the repository
-└── styles/
-    └── base.css            # Legacy stylesheet retained in the repository
+├── index.html
+├── README.md
+└── assets/
+    └── images/
+        └── logo.png
 ```
 
-The deployed website is currently assembled in `index.html`. The files under `sections/` and `styles/` are retained as part of the repository structure; they are not currently imported as separate modules by the deployed page.
+The website is implemented in a single `index.html` file. It contains the page markup, styles, and client-side interactions. The logo is the only locally stored image asset; product photography and external libraries are loaded from their respective providers.
 
 ## Tech stack
 
 - HTML5
-- Tailwind CSS, loaded from its CDN
+- Tailwind CSS via CDN
 - CSS for custom styling, responsive layouts, and animations
-- Vanilla JavaScript for interactive elements such as the mobile navigation, order modal, and scroll effects
-- Lucide for icons
+- Vanilla JavaScript for interactive elements
+- Lucide icons
 - Google Fonts: Inter and Playfair Display
-
-Tailwind CSS, Lucide, and Google Fonts are loaded from external CDNs.
 
 ## Local development
 
