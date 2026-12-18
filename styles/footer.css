@@ -1,0 +1,8 @@
+.footer {
+  background: var(--pixy-100); border-top: 1px solid rgba(241, 212, 214, 0.8);
+  padding-top: 2.5rem; padding-bottom: 2.5rem;
+}
+.footer-brand {
+  font-family: 'Playfair Display', Georgia, serif; font-weight: 700;
+  font-size: 1.5rem; letter-spacing: 0.02em; color: var(--pixy-500);
+}
