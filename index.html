@@ -6,13 +6,13 @@
     <title>Pixy MDG — Aesthetic Accessories & Commandes Pinduoduo</title>
     <link rel="icon" type="image/png" href="assets/images/logo.png">
     <link rel="apple-touch-icon" href="assets/images/logo.png">
-    <!-- Tailwind CSS CDN -->
+    
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Inter & Playfair Display -->
+    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
-    <!-- Lucide Icons -->
+    
     <script src="https://unpkg.com/lucide@latest"></script>
     <script>
         tailwind.config = {
@@ -43,7 +43,7 @@
         }
     </script>
     <style>
-        /* Soft floating animation for hero elements */
+        
         @keyframes float {
             0%, 100% { transform: translateY(0px); }
             50% { transform: translateY(-10px); }
@@ -52,7 +52,7 @@
             animation: float 4.5s ease-in-out infinite;
         }
 
-        /* Subtle breathing animation for background blobs */
+        
         @keyframes pulseSlow {
             0%, 100% { transform: scale(1); opacity: 0.45; }
             50% { transform: scale(1.12); opacity: 0.7; }
@@ -61,7 +61,7 @@
             animation: pulseSlow 7s ease-in-out infinite;
         }
 
-        /* Smooth fade-in-up animation for hero content */
+        
         @keyframes fadeInUp {
             from {
                 opacity: 0;
@@ -78,7 +78,7 @@
         .delay-150 { animation-delay: 0.15s; opacity: 0; }
         .delay-300 { animation-delay: 0.3s; opacity: 0; }
 
-        /* Scroll reveal classes controlled by JS IntersectionObserver */
+        
         .reveal {
             opacity: 0;
             transform: translateY(28px);
@@ -89,7 +89,7 @@
             transform: translateY(0);
         }
 
-        /* Requested readability adjustments only */
+        
         #stock .text-xs { font-size: 0.875rem; line-height: 1.55; }
         #stock h3 { font-size: 1.2rem; }
         #pinduoduo .text-xs { font-size: 0.875rem; line-height: 1.55; }
@@ -100,11 +100,11 @@
 </head>
 <body class="bg-pixy-50 text-pixy-dark font-sans antialiased selection:bg-pixy-200 selection:text-pixy-dark">
 
-    <!-- Navigation Bar -->
+    
     <header class="sticky top-0 z-50 bg-pixy-50/90 backdrop-blur-md border-b border-pixy-200/70">
         <div class="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20">
             <div class="flex justify-between items-center h-20">
-                <!-- Pixy Logo -->
+                
                 <a href="#" class="flex items-center gap-3 group">
                     <div class="w-11 h-11 rounded-2xl bg-pixy-100 border border-pixy-200 flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
                         <img src="assets/images/logo.png" alt="PIXY" class="w-8 h-8 object-contain">
@@ -115,7 +115,7 @@
                     </div>
                 </a>
 
-                <!-- Desktop Navigation Links -->
+                
                 <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-pixy-dark/80">
                     <a href="#stock" class="hover:text-pixy-500 transition-colors">En Stock</a>
                     <a href="#pinduoduo" class="hover:text-pixy-500 transition-colors">Commandes Pinduoduo</a>
@@ -123,7 +123,7 @@
                     <a href="#livraison" class="hover:text-pixy-500 transition-colors">Livraison & Retrait</a>
                 </nav>
 
-                <!-- Facebook CTA Button -->
+                
                 <div class="flex items-center gap-3">
                     <a href="https://web.facebook.com/pixymdg" target="_blank" rel="noopener noreferrer"
                        class="inline-flex items-center gap-2 bg-pixy-400 hover:bg-pixy-500 text-white text-sm font-medium px-5 py-2.5 rounded-full shadow-sm hover:shadow-md transition-all">
@@ -131,7 +131,7 @@
                         <span class="hidden sm:inline">Commander sur Facebook</span>
                         <span class="sm:hidden">Facebook</span>
                     </a>
-                    <!-- Mobile Menu Toggle -->
+                    
                     <button id="mobile-menu-btn" class="md:hidden p-2 rounded-xl text-pixy-dark hover:bg-pixy-100 transition-colors" aria-label="Menu">
                         <i data-lucide="menu" class="w-6 h-6"></i>
                     </button>
@@ -139,7 +139,7 @@
             </div>
         </div>
 
-        <!-- Mobile Dropdown Menu -->
+        
         <div id="mobile-menu" class="hidden md:hidden bg-pixy-50 border-t border-pixy-200 px-4 py-4 space-y-3">
             <a href="#stock" class="block py-2 text-sm font-medium text-pixy-dark hover:text-pixy-500">Articles en stock</a>
             <a href="#pinduoduo" class="block py-2 text-sm font-medium text-pixy-dark hover:text-pixy-500">Commandes Pinduoduo</a>
@@ -148,16 +148,16 @@
         </div>
     </header>
 
-    <!-- Hero Section -->
+    
     <section class="relative overflow-hidden py-12 sm:py-16 lg:py-20 flex items-center">
-        <!-- Decorative Background Blurs -->
+        
         <div class="absolute -top-24 -right-24 w-96 h-96 bg-pixy-200/40 rounded-full blur-3xl pointer-events-none animate-pulse-slow"></div>
         <div class="absolute -bottom-24 -left-24 w-80 h-80 bg-pixy-300/25 rounded-full blur-3xl pointer-events-none animate-pulse-slow" style="animation-delay: 3s;"></div>
 
         <div class="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20 relative z-10 w-full">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 
-                <!-- Intro Copy -->
+                
                 <div class="lg:col-span-7 text-center lg:text-left">
                     <div class="inline-flex items-center gap-2 bg-white/85 border border-pixy-200 px-4 py-1.5 rounded-full text-xs font-medium text-pixy-500 mb-6 shadow-sm animate-fade-in-up">
                         <span>🌸</span>
@@ -185,7 +185,7 @@
                         </a>
                     </div>
 
-                    <!-- Mini Trust Badges -->
+                    
                     <div class="grid grid-cols-3 gap-4 mt-10 pt-8 border-t border-pixy-200/70 max-w-lg mx-auto lg:mx-0 animate-fade-in-up delay-300">
                         <div>
                             <p class="font-serif font-bold text-xl text-pixy-500">1 ¥</p>
@@ -202,7 +202,7 @@
                     </div>
                 </div>
 
-                <!-- Hero Visual: Pixy MDG Brand Card -->
+                
                 <div class="lg:col-span-5 flex justify-center animate-fade-in-up delay-300">
                     <div class="relative w-full max-w-sm">
                         <div class="bg-white rounded-[2.5rem] p-4 shadow-xl border border-pixy-200/80 animate-float">
@@ -216,7 +216,7 @@
                                 </div>
                             </div>
                         </div>
-                        <!-- Floating Pinduoduo Badge -->
+                        
                         <div class="absolute -bottom-4 -left-4 bg-white rounded-2xl p-3 shadow-lg border border-pixy-200 flex items-center gap-3 hover:scale-105 transition-transform">
                             <div class="w-10 h-10 rounded-xl bg-pdd-light flex items-center justify-center text-pdd-red font-bold text-sm">
                                 拼
@@ -233,7 +233,7 @@
         </div>
     </section>
 
-    <!-- In-Stock Products Section -->
+    
     <section id="stock" class="py-16 sm:py-20 bg-white border-y border-pixy-100 reveal">
         <div class="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20">
             <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
@@ -246,10 +246,10 @@
                 </p>
             </div>
 
-            <!-- Product Grid -->
+            
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                 
-                <!-- Product 1: Aesthetic Fan -->
+                
                 <div class="group bg-pixy-50 rounded-3xl overflow-hidden border border-pixy-100 hover:border-pixy-300 transition-all hover:shadow-md hover:-translate-y-1 flex flex-col">
                     <div class="relative aspect-square overflow-hidden bg-pixy-100">
                         <img src="https://japonify.fr/cdn/shop/files/eventail-japonais-cadeau-fan-japon-femme-japonify-1_535x.jpg?v=1754756880"
@@ -265,7 +265,7 @@
                     </div>
                 </div>
 
-                <!-- Product 2: Titanium Necklace -->
+                
                 <div class="group bg-pixy-50 rounded-3xl overflow-hidden border border-pixy-100 hover:border-pixy-300 transition-all hover:shadow-md hover:-translate-y-1 flex flex-col">
                     <div class="relative aspect-square overflow-hidden bg-pixy-100">
                         <img src="https://nonitajewelry.com/cdn/shop/products/20230130_100524-Copy_3.jpg?v=1677338411&width=533"
@@ -281,7 +281,7 @@
                     </div>
                 </div>
 
-                <!-- Product 3: Cute Hair Claw -->
+                
                 <div class="group bg-pixy-50 rounded-3xl overflow-hidden border border-pixy-100 hover:border-pixy-300 transition-all hover:shadow-md hover:-translate-y-1 flex flex-col">
                     <div class="relative aspect-square overflow-hidden bg-pixy-100">
                         <img src="https://fashionalley.co.in/image/cache/catalog/1778496512121.jpg-600x600.jpeg"
@@ -297,7 +297,7 @@
                     </div>
                 </div>
 
-                <!-- Product 4: Pastel Pocket Mirror -->
+                
                 <div class="group bg-pixy-50 rounded-3xl overflow-hidden border border-pixy-100 hover:border-pixy-300 transition-all hover:shadow-md hover:-translate-y-1 flex flex-col">
                     <div class="relative aspect-square overflow-hidden bg-pixy-100">
                         <img src="https://image.rakuten.co.jp/kobe-s/cabinet/itempic2717/zak-96267_1.jpg"
@@ -317,20 +317,20 @@
         </div>
     </section>
 
-    <!-- Pinduoduo Custom Orders Section with Device Mockup -->
+    
     <section id="pinduoduo" class="py-16 sm:py-20 bg-pixy-50 relative overflow-hidden reveal">
         <div class="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20">
             <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
                 
-                <!-- Left: Smartphone Mockup showing Pinduoduo app open -->
+                
                 <div class="lg:col-span-5 flex justify-center order-2 lg:order-1">
                     <div class="relative mx-auto w-[280px] sm:w-[300px] bg-neutral-900 rounded-[2.8rem] p-3 shadow-2xl border-4 border-neutral-800">
-                        <!-- Phone Notch -->
+                        
                         <div class="absolute top-0 left-1/2 -translate-x-1/2 w-28 h-5 bg-neutral-900 rounded-b-2xl z-20"></div>
                         
-                        <!-- Screen Content: Simulated Pinduoduo App -->
+                        
                         <div class="bg-gray-50 rounded-[2.2rem] overflow-hidden h-[540px] flex flex-col">
-                            <!-- App Header -->
+                            
                             <div class="bg-pdd-red text-white px-4 pt-7 pb-3">
                                 <div class="flex items-center justify-between mb-2">
                                     <span class="font-bold text-sm tracking-wide">拼多多 Pinduoduo</span>
@@ -342,7 +342,7 @@
                                 </div>
                             </div>
 
-                            <!-- Simulated Categories -->
+                            
                             <div class="flex gap-2 px-3 py-2 bg-white border-b border-gray-100 text-[10px] font-medium text-gray-600 overflow-hidden">
                                 <span class="text-pdd-red font-bold border-b-2 border-pdd-red pb-0.5">Tout</span>
                                 <span>Mode</span>
@@ -351,7 +351,7 @@
                                 <span>Tech</span>
                             </div>
 
-                            <!-- Simulated Product Feed -->
+                            
                             <div class="p-3 grid grid-cols-2 gap-2.5 flex-1 overflow-hidden">
                                 <div class="bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
                                     <div class="h-24 bg-pink-50 flex items-center justify-center text-2xl">🎀</div>
@@ -383,7 +383,7 @@
                                 </div>
                             </div>
 
-                            <!-- Bottom Action Bar -->
+                            
                             <div class="bg-white border-t border-gray-200 px-3 py-2.5 flex items-center justify-between">
                                 <span class="text-[10px] text-gray-500">1 ¥ = 1.000 Ar</span>
                                 <a href="https://web.facebook.com/pixymdg" target="_blank" rel="noopener noreferrer"
@@ -395,7 +395,7 @@
                     </div>
                 </div>
 
-                <!-- Right: Explanation & Benefits -->
+                
                 <div class="lg:col-span-7 order-1 lg:order-2">
                     <div class="inline-flex items-center gap-2 bg-pdd-light text-pdd-red text-xs font-semibold px-3.5 py-1.5 rounded-full mb-4">
                         <i data-lucide="globe" class="w-3.5 h-3.5"></i>
@@ -408,7 +408,7 @@
                         Chez <strong>Pixy MDG</strong>, <strong>tous les types d’articles sont pris en charge</strong> ! Vêtements, chaussures, accessoires de mode, coques de téléphone, papeterie, décoration de chambre ou petits gadgets : nous nous occupons de tout de la commande jusqu'à Antananarivo.
                     </p>
 
-                    <!-- Steps Grid -->
+                    
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
                         <div class="bg-white p-5 rounded-2xl border border-pixy-100 shadow-sm hover:-translate-y-1 transition-transform">
                             <span class="w-8 h-8 rounded-full bg-pixy-100 text-pixy-500 font-bold text-sm flex items-center justify-center mb-3">1</span>
@@ -443,7 +443,7 @@
         </div>
     </section>
 
-    <!-- Improved Terms & Conditions Section -->
+    
     <section id="modalites" class="py-16 sm:py-20 bg-white border-t border-pixy-100 reveal">
         <div class="max-w-5xl mx-auto px-6 sm:px-12 lg:px-20">
             <div class="text-center mb-10">
@@ -457,7 +457,7 @@
             <div class="bg-pixy-50 rounded-[2rem] p-6 sm:p-10 border border-pixy-200/70 shadow-sm space-y-6">
                 
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    <!-- Rule 1 -->
+                    
                     <div class="flex gap-4">
                         <div class="w-10 h-10 rounded-2xl bg-white border border-pixy-200 flex items-center justify-center text-pixy-500 shrink-0 shadow-sm">
                             <i data-lucide="link" class="w-5 h-5"></i>
@@ -470,7 +470,7 @@
                         </div>
                     </div>
 
-                    <!-- Rule 2 -->
+                    
                     <div class="flex gap-4">
                         <div class="w-10 h-10 rounded-2xl bg-white border border-pixy-200 flex items-center justify-center text-pixy-500 shrink-0 shadow-sm">
                             <i data-lucide="wallet" class="w-5 h-5"></i>
@@ -483,7 +483,7 @@
                         </div>
                     </div>
 
-                    <!-- Rule 3 -->
+                    
                     <div class="flex gap-4">
                         <div class="w-10 h-10 rounded-2xl bg-white border border-pixy-200 flex items-center justify-center text-pixy-500 shrink-0 shadow-sm">
                             <i data-lucide="shield-alert" class="w-5 h-5"></i>
@@ -496,7 +496,7 @@
                         </div>
                     </div>
 
-                    <!-- Rule 4 -->
+                    
                     <div class="flex gap-4">
                         <div class="w-10 h-10 rounded-2xl bg-white border border-pixy-200 flex items-center justify-center text-pixy-500 shrink-0 shadow-sm">
                             <i data-lucide="clock" class="w-5 h-5"></i>
@@ -510,7 +510,7 @@
                     </div>
                 </div>
 
-                <!-- Highlight Note -->
+                
                 <div class="bg-white/90 rounded-2xl p-4 border border-pixy-200 flex items-start sm:items-center gap-3 text-sm text-pixy-dark/80">
                     <span class="text-lg">💡</span>
                     <p>
@@ -522,7 +522,7 @@
         </div>
     </section>
 
-    <!-- Delivery & Pickup Location Section -->
+    
     <section id="livraison" class="py-16 sm:py-20 bg-pixy-50 reveal">
         <div class="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20">
             <div class="text-center mb-10">
@@ -534,7 +534,7 @@
             </div>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
                 
-                <!-- Pickup Point Card -->
+                
                 <div class="bg-white rounded-3xl p-8 border border-pixy-200/70 shadow-sm hover:-translate-y-1 transition-transform flex flex-col justify-between">
                     <div>
                         <div class="w-12 h-12 rounded-2xl bg-pixy-100 flex items-center justify-center text-pixy-500 mb-5">
@@ -551,7 +551,7 @@
                     </div>
                 </div>
 
-                <!-- Delivery Card -->
+                
                 <div class="bg-white rounded-3xl p-8 border border-pixy-200/70 shadow-sm hover:-translate-y-1 transition-transform flex flex-col justify-between">
                     <div>
                         <div class="w-12 h-12 rounded-2xl bg-pixy-100 flex items-center justify-center text-pixy-500 mb-5">
@@ -572,7 +572,7 @@
         </div>
     </section>
 
-    <!-- Footer -->
+    
     <footer class="bg-pixy-100 text-pixy-dark border-t border-pixy-200/80 py-10 sm:py-12">
         <div class="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20 flex flex-col md:flex-row items-center justify-between gap-6">
             <div class="text-center md:text-left">
@@ -590,7 +590,7 @@
         </div>
     </footer>
 
-    <!-- Interactive Order Modal (Replaces alert()) -->
+    
     <div id="order-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm p-4">
         <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-pixy-200 relative">
             <button onclick="closeOrderModal()" class="absolute top-4 right-4 p-2 rounded-full text-pixy-dark/60 hover:bg-pixy-100 transition-colors" aria-label="Fermer">
@@ -622,17 +622,12 @@
     </div>
 
     <script>
-        // Initialize Lucide icons
         lucide.createIcons();
-
-        // Mobile menu toggle
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
         mobileMenuBtn.addEventListener('click', () => {
             mobileMenu.classList.toggle('hidden');
         });
-
-        // Scroll Reveal Animation using IntersectionObserver
         const revealElements = document.querySelectorAll('.reveal');
         const revealObserver = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
@@ -644,8 +639,6 @@
         }, { threshold: 0.12 });
 
         revealElements.forEach(el => revealObserver.observe(el));
-
-        // Order modal logic
         const orderModal = document.getElementById('order-modal');
         const orderMessage = document.getElementById('order-message');
         const copyBtnText = document.getElementById('copy-btn-text');
@@ -659,8 +652,6 @@
         function closeOrderModal() {
             orderModal.classList.add('hidden');
         }
-
-        // Copy message using execCommand for iframe compatibility
         function copyOrderMessage() {
             orderMessage.select();
             orderMessage.setSelectionRange(0, 99999);
@@ -674,8 +665,6 @@
                 copyBtnText.textContent = 'Erreur de copie';
             }
         }
-
-        // Close modal when clicking outside the card
         orderModal.addEventListener('click', (e) => {
             if (e.target === orderModal) {
                 closeOrderModal();
