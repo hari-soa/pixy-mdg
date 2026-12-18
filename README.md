@@ -33,7 +33,6 @@ The website is implemented in a single `index.html` file. It contains the page m
 - HTML5
 - Tailwind CSS via CDN
 - CSS for custom styling, responsive layouts, and animations
-- Vanilla JavaScript for interactive elements
 - Lucide icons
 - Google Fonts: Inter and Playfair Display
 
