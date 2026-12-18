@@ -1,50 +1,55 @@
 # PIXY MDG — Aesthetic Accessories
 
-Site vitrine de **PIXY MDG**, basé à Antananarivo, Madagascar. Le site présente les accessoires disponibles en stock, les commandes personnalisées sur Pinduoduo, les modalités de commande ainsi que les options de livraison et de retrait.
+PIXY MDG is a storefront based in Antananarivo, Madagascar. The website showcases products available in local stock, explains how to place custom orders through Pinduoduo, and provides ordering, delivery, and pickup information.
 
-L'interface destinée aux visiteurs est en français.
+**The customer-facing website is in French.** Source code comments, project documentation, and developer-facing descriptions are written in English.
 
-## Fonctionnalités
+## Features
 
-- Présentation de la marque et navigation par sections.
-- Catalogue des articles disponibles immédiatement.
-- Informations sur les commandes Pinduoduo.
-- Modalités de commande, acompte et délais.
-- Informations de livraison et point de retrait.
-- Fenêtre de commande avec message à copier et lien vers Facebook.
-- Mise en page responsive et animations d'apparition au défilement.
-- Logo PIXY utilisé dans l'en-tête et comme favicon.
+- Brand landing page and responsive navigation.
+- Product catalogue for items available in Antananarivo.
+- Information and instructions for custom Pinduoduo orders.
+- Order terms, deposit requirements, and estimated delivery times.
+- Local delivery and pickup details.
+- Order modal with a pre-filled message that customers can copy and send through Facebook.
+- Responsive layout, hover effects, and scroll/entry animations.
+- PIXY logo used in the site header and browser favicon.
 
-## Structure du dépôt
+## Repository structure
 
 ```
-├── index.html           # Page complète : contenu, styles et interactions
-├── README.md
+.
+├── index.html              # Main page, including page content, styles, and interactions
+├── README.md               # Project documentation
 ├── assets/
 │   └── images/
-│       └── logo.png     # Logo PIXY
-├── sections/            # Fichiers de sections conservés dans le dépôt
+│       └── logo.png        # PIXY brand logo and favicon
+├── sections/               # Reference section files retained in the repository
 └── styles/
-    └── base.css         # Feuille de styles conservée dans le dépôt
+    └── base.css            # Legacy stylesheet retained in the repository
 ```
 
-La page actuellement déployée est construite dans `index.html`. Les sections, styles et scripts utilisés par cette page sont intégrés ou chargés depuis ce fichier ; les anciens fichiers séparés du dépôt sont conservés pour préserver la structure existante.
+The deployed website is currently assembled in `index.html`. The files under `sections/` and `styles/` are retained as part of the repository structure; they are not currently imported as separate modules by the deployed page.
 
-## Technologies
+## Tech stack
 
 - HTML5
-- Tailwind CSS via CDN
-- CSS pour les styles et animations
-- JavaScript natif pour le menu mobile, les animations au défilement et la fenêtre de commande
-- Lucide pour les icônes
-- Google Fonts : Inter et Playfair Display
+- Tailwind CSS, loaded from its CDN
+- CSS for custom styling, responsive layouts, and animations
+- Vanilla JavaScript for interactive elements such as the mobile navigation, order modal, and scroll effects
+- Lucide for icons
+- Google Fonts: Inter and Playfair Display
 
-Les ressources Tailwind, Lucide et Google Fonts sont chargées depuis leurs CDN respectifs.
+Tailwind CSS, Lucide, and Google Fonts are loaded from external CDNs.
 
-## Commander
+## Local development
 
-Page Facebook : https://web.facebook.com/pixymdg
+Open `index.html` in a browser, or serve the repository with any static HTTP server. No build step is currently required.
 
-## Déploiement
+## Contact and orders
 
-Le site est déployé avec **Vercel**.
+Facebook page: https://web.facebook.com/pixymdg
+
+## Deployment
+
+The website is deployed on [Vercel](https://vercel.com/).
