@@ -1,0 +1,15 @@
+.terms-section { padding-top: 3.5rem; padding-bottom: 4rem; background: white; }
+.rule-card {
+  background: var(--pixy-50); border: 1px solid var(--pixy-100); border-radius: 1.15rem;
+  padding: 1.25rem 1.35rem; display: flex; gap: 1rem; align-items: flex-start; transition: background 0.2s;
+}
+.rule-card:hover { background: var(--pixy-100); }
+.rule-icon {
+  width: 2.25rem; height: 2.25rem; border-radius: 0.75rem; background: white;
+  border: 1px solid var(--pixy-200); display: flex; align-items: center; justify-content: center;
+  color: var(--pixy-500); flex-shrink: 0;
+}
+.highlight-note {
+  background: linear-gradient(135deg, var(--pixy-100), var(--pixy-50));
+  border: 1px solid var(--pixy-200); border-radius: 1.25rem; padding: 1.25rem 1.5rem;
+}
