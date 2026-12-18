@@ -1,13 +1,20 @@
 # PIXY MDG — Aesthetic Accessories
 
-Site vitrine pour **Pixy MDG** (Antananarivo, Madagascar) : accessoires aesthetic + commandes Pinduoduo.
+Showcase site for **Pixy MDG** (Antananarivo, Madagascar): aesthetic lifestyle accessories and Pinduoduo custom orders.
+
+The project codebase is in English. The user-facing interface is in French.
 
 ## Structure
 
 ```
-├── index.html              # Page principale (assemblage des sections)
-├── assets/images/          # Logo + images produits
-├── sections/               # Snippets HTML par section (1 section = 1 fichier)
+├── index.html
+├── assets/images/
+│   ├── logo.png
+│   ├── product-eventail.jpg
+│   ├── product-collier.jpg
+│   ├── product-pince.jpg
+│   └── product-miroir.jpg
+├── sections/
 │   ├── header.html
 │   ├── hero.html
 │   ├── products.html
@@ -16,7 +23,7 @@ Site vitrine pour **Pixy MDG** (Antananarivo, Madagascar) : accessoires aestheti
 │   ├── delivery.html
 │   ├── footer.html
 │   └── modal.html
-├── styles/                 # Styles séparés (Tailwind + CSS custom)
+├── styles/
 │   ├── base.css
 │   ├── header.css
 │   ├── hero.css
@@ -32,16 +39,16 @@ Site vitrine pour **Pixy MDG** (Antananarivo, Madagascar) : accessoires aestheti
 
 ## Stack
 
-- HTML5 sémantique
-- Tailwind CSS (CDN) + CSS custom par section
+- Semantic HTML5
+- Tailwind CSS (CDN) + section-level custom CSS
 - Lucide Icons
 - Google Fonts (Inter + Playfair Display)
-- Responsive jusqu'à iPhone 5s (~320px)
+- Responsive design (including small screens ~320px)
 
-## Lien Facebook
+## Facebook
 
 https://web.facebook.com/pixymdg
 
-## Déploiement
+## Deployment
 
-Ouvrez simplement `index.html` ou hébergez le dossier sur GitHub Pages / Netlify / Vercel.
+Deployed on Vercel.
