@@ -1,675 +1,144 @@
 <!DOCTYPE html>
-<html lang="fr" class="scroll-smooth">
+<html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pixy MDG — Aesthetic Accessories & Commandes Pinduoduo</title>
-    <link rel="icon" type="image/png" href="assets/images/logo.png">
-    <link rel="apple-touch-icon" href="assets/images/logo.png">
-    
-    <script src="https://cdn.tailwindcss.com"></script>
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
-    
-    <script src="https://unpkg.com/lucide@latest"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        pixy: {
-                            50: '#FCF5F5',
-                            100: '#F7E7E8',
-                            200: '#F1D4D6',
-                            300: '#E7B6B9',
-                            400: '#DB9297',
-                            500: '#CC7379',
-                            600: '#B85960',
-                            dark: '#4A3B3C',
-                        },
-                        pdd: {
-                            red: '#E02E24',
-                            light: '#FFF1F0',
-                        }
-                    },
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                        serif: ['Playfair Display', 'serif'],
-                    }
-                }
-            }
-        }
-    </script>
-    <style>
-        
-        @keyframes float {
-            0%, 100% { transform: translateY(0px); }
-            50% { transform: translateY(-10px); }
-        }
-        .animate-float {
-            animation: float 4.5s ease-in-out infinite;
-        }
-
-        
-        @keyframes pulseSlow {
-            0%, 100% { transform: scale(1); opacity: 0.45; }
-            50% { transform: scale(1.12); opacity: 0.7; }
-        }
-        .animate-pulse-slow {
-            animation: pulseSlow 7s ease-in-out infinite;
-        }
-
-        
-        @keyframes fadeInUp {
-            from {
-                opacity: 0;
-                transform: translateY(24px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-        .animate-fade-in-up {
-            animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
-        }
-        .delay-150 { animation-delay: 0.15s; opacity: 0; }
-        .delay-300 { animation-delay: 0.3s; opacity: 0; }
-
-        
-        .reveal {
-            opacity: 0;
-            transform: translateY(28px);
-            transition: opacity 0.7s ease-out, transform 0.7s ease-out;
-        }
-        .reveal.active {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        
-        #stock .text-xs { font-size: 0.875rem; line-height: 1.55; }
-        #stock h3 { font-size: 1.2rem; }
-        #pinduoduo .text-xs { font-size: 0.875rem; line-height: 1.55; }
-        #pinduoduo h3 { font-size: 1rem; }
-        #modalites .text-xs { font-size: 0.875rem; line-height: 1.65; }
-        #livraison .text-xs { font-size: 0.875rem; line-height: 1.65; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixy MDG — Aesthetic Accessories &amp; Commandes Pinduoduo</title>
+  <meta name="description" content="Accessoires cute &amp; aesthetic à Antananarivo : articles en stock et commandes Pinduoduo (1 ¥ = 1.000 Ar).">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components/header.css">
+  <link rel="stylesheet" href="assets/css/components/footer.css">
+  <link rel="stylesheet" href="assets/css/pages/home.css">
 </head>
-<body class="bg-pixy-50 text-pixy-dark font-sans antialiased selection:bg-pixy-200 selection:text-pixy-dark">
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="site-header__bar">
+        <a href="index.html" class="logo" aria-label="Pixy MDG — accueil">
+          <span class="logo__mark">P</span>
+          <span class="logo__text">
+            <span class="logo__name">PIXY</span>
+            <span class="logo__tagline">Aesthetic Accessories</span>
+          </span>
+        </a>
 
-    
-    <header class="sticky top-0 z-50 bg-pixy-50/90 backdrop-blur-md border-b border-pixy-200/70">
-        <div class="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20">
-            <div class="flex justify-between items-center h-20">
-                
-                <a href="#" class="flex items-center gap-3 group">
-                    <div class="w-11 h-11 rounded-2xl bg-pixy-100 border border-pixy-200 flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
-                        <img src="assets/images/logo.png" alt="PIXY" class="w-8 h-8 object-contain">
-                    </div>
-                    <div class="flex flex-col">
-                        <span class="font-serif font-bold text-2xl leading-none tracking-wide text-pixy-400">PIXY</span>
-                        <span class="text-[9px] uppercase tracking-[0.22em] text-pixy-dark/70 mt-1">Aesthetic Accessories</span>
-                    </div>
-                </a>
+        <nav class="nav" aria-label="Navigation principale">
+        <a href="stock.html" class="nav__link">En Stock</a>
+        <a href="pinduoduo.html" class="nav__link">Commandes Pinduoduo</a>
+        <a href="terms.html" class="nav__link">Modalités</a>
+        <a href="delivery.html" class="nav__link">Livraison &amp; Retrait</a>
+        </nav>
 
-                
-                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-pixy-dark/80">
-                    <a href="#stock" class="hover:text-pixy-500 transition-colors">En Stock</a>
-                    <a href="#pinduoduo" class="hover:text-pixy-500 transition-colors">Commandes Pinduoduo</a>
-                    <a href="#modalites" class="hover:text-pixy-500 transition-colors">Modalités</a>
-                    <a href="#livraison" class="hover:text-pixy-500 transition-colors">Livraison & Retrait</a>
-                </nav>
-
-                
-                <div class="flex items-center gap-3">
-                    <a href="https://web.facebook.com/pixymdg" target="_blank" rel="noopener noreferrer"
-                       class="inline-flex items-center gap-2 bg-pixy-400 hover:bg-pixy-500 text-white text-sm font-medium px-5 py-2.5 rounded-full shadow-sm hover:shadow-md transition-all">
-                        <i data-lucide="message-circle" class="w-4 h-4"></i>
-                        <span class="hidden sm:inline">Commander sur Facebook</span>
-                        <span class="sm:hidden">Facebook</span>
-                    </a>
-                    
-                    <button id="mobile-menu-btn" class="md:hidden p-2 rounded-xl text-pixy-dark hover:bg-pixy-100 transition-colors" aria-label="Menu">
-                        <i data-lucide="menu" class="w-6 h-6"></i>
-                    </button>
-                </div>
-            </div>
+        <div class="site-header__actions">
+          <a href="https://web.facebook.com/pixymdg" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+            <i data-lucide="message-circle" class="icon"></i>
+            <span class="site-header__cta-long">Commander sur Facebook</span>
+            <span class="site-header__cta-short">Facebook</span>
+          </a>
+          <button id="mobile-menu-btn" class="menu-toggle" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu">
+            <i data-lucide="menu" class="icon icon--lg"></i>
+          </button>
         </div>
-
-        
-        <div id="mobile-menu" class="hidden md:hidden bg-pixy-50 border-t border-pixy-200 px-4 py-4 space-y-3">
-            <a href="#stock" class="block py-2 text-sm font-medium text-pixy-dark hover:text-pixy-500">Articles en stock</a>
-            <a href="#pinduoduo" class="block py-2 text-sm font-medium text-pixy-dark hover:text-pixy-500">Commandes Pinduoduo</a>
-            <a href="#modalites" class="block py-2 text-sm font-medium text-pixy-dark hover:text-pixy-500">Modalités & Conditions</a>
-            <a href="#livraison" class="block py-2 text-sm font-medium text-pixy-dark hover:text-pixy-500">Livraison & Point de retrait</a>
-        </div>
-    </header>
-
-    
-    <section class="relative overflow-hidden py-12 sm:py-16 lg:py-20 flex items-center">
-        
-        <div class="absolute -top-24 -right-24 w-96 h-96 bg-pixy-200/40 rounded-full blur-3xl pointer-events-none animate-pulse-slow"></div>
-        <div class="absolute -bottom-24 -left-24 w-80 h-80 bg-pixy-300/25 rounded-full blur-3xl pointer-events-none animate-pulse-slow" style="animation-delay: 3s;"></div>
-
-        <div class="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20 relative z-10 w-full">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                
-                
-                <div class="lg:col-span-7 text-center lg:text-left">
-                    <div class="inline-flex items-center gap-2 bg-white/85 border border-pixy-200 px-4 py-1.5 rounded-full text-xs font-medium text-pixy-500 mb-6 shadow-sm animate-fade-in-up">
-                        <span>🌸</span>
-                        <span>Antananarivo, Madagascar • 1 ¥ = 1.000 Ar</span>
-                    </div>
-
-                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-pixy-dark leading-tight mb-6 animate-fade-in-up delay-150">
-                        Tes petits détails <span class="text-pixy-400 italic">cute & aesthetic</span> à petit prix à Mada.
-                    </h1>
-
-                    <p class="text-base sm:text-lg text-pixy-dark/75 max-w-2xl mx-auto lg:mx-0 mb-8 leading-relaxed animate-fade-in-up delay-150">
-                        Découvrez nos accessoires lifestyle disponibles immédiatement ou commandez <strong>n’importe quel article</strong> directement depuis <strong>Pinduoduo</strong> et sur photo !
-                    </p>
-
-                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 animate-fade-in-up delay-300">
-                        <a href="#stock"
-                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-pixy-dark hover:bg-pixy-dark/90 text-white font-medium px-7 py-3.5 rounded-full shadow-md hover:-translate-y-0.5 transition-all">
-                            <i data-lucide="sparkles" class="w-4 h-4"></i>
-                            <span>Voir le catalogue</span>
-                        </a>
-                        <a href="https://web.facebook.com/pixymdg" target="_blank" rel="noopener noreferrer"
-                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-pixy-100 text-pixy-dark border border-pixy-200 font-medium px-7 py-3.5 rounded-full shadow-sm hover:-translate-y-0.5 transition-all">
-                            <i data-lucide="smartphone" class="w-4 h-4 text-pdd-red"></i>
-                            <span>Commander sur Pinduoduo</span>
-                        </a>
-                    </div>
-
-                    
-                    <div class="grid grid-cols-3 gap-4 mt-10 pt-8 border-t border-pixy-200/70 max-w-lg mx-auto lg:mx-0 animate-fade-in-up delay-300">
-                        <div>
-                            <p class="font-serif font-bold text-xl text-pixy-500">1 ¥</p>
-                            <p class="text-xs text-pixy-dark/70 mt-0.5">= 1.000 Ar</p>
-                        </div>
-                        <div>
-                            <p class="font-serif font-bold text-xl text-pixy-500">2-3 sem.</p>
-                            <p class="text-xs text-pixy-dark/70 mt-0.5">Délai d'arrivée</p>
-                        </div>
-                        <div>
-                            <p class="font-serif font-bold text-xl text-pixy-500">3.000 Ar</p>
-                            <p class="text-xs text-pixy-dark/70 mt-0.5">Livraison Tana</p>
-                        </div>
-                    </div>
-                </div>
-
-                
-                <div class="lg:col-span-5 flex justify-center animate-fade-in-up delay-300">
-                    <div class="relative w-full max-w-sm">
-                        <div class="bg-white rounded-[2.5rem] p-4 shadow-xl border border-pixy-200/80 animate-float">
-                            <div class="bg-pixy-100 rounded-[2rem] overflow-hidden p-8 text-center flex flex-col items-center justify-center min-h-[340px] relative">
-                                <h2 class="font-serif font-bold text-5xl text-pixy-400 tracking-wider mb-2">PIXY</h2>
-                                <p class="text-xs uppercase tracking-[0.28em] text-pixy-dark/75 mb-1">Aesthetic Accessories</p>
-                                <p class="font-serif text-sm tracking-[0.2em] text-pixy-dark/60 mb-6">MDG</p>
-                                
-                                <div class="bg-white/90 backdrop-blur-sm px-5 py-2.5 rounded-2xl border border-pixy-200 shadow-sm text-xs text-pixy-dark/80 font-medium">
-                                    Tous types d'articles pris en charge 🛍️
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <div class="absolute -bottom-4 -left-4 bg-white rounded-2xl p-3 shadow-lg border border-pixy-200 flex items-center gap-3 hover:scale-105 transition-transform">
-                            <div class="w-10 h-10 rounded-xl bg-pdd-light flex items-center justify-center text-pdd-red font-bold text-sm">
-                                拼
-                            </div>
-                            <div>
-                                <p class="text-xs font-bold text-pixy-dark">Pinduoduo</p>
-                                <p class="text-[11px] text-pixy-dark/60">1 ¥ = 1.000 Ar</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    
-    <section id="stock" class="py-16 sm:py-20 bg-white border-y border-pixy-100 reveal">
-        <div class="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20">
-            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
-                <div>
-                    <span class="text-xs font-semibold uppercase tracking-widest text-pixy-400">Stock à Antananarivo</span>
-                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-pixy-dark mt-2">Disponibles immédiatement</h2>
-                </div>
-                <p class="text-sm text-pixy-dark/70 max-w-md">
-                    Pas besoin d'attendre ! Ces articles sont prêts à être récupérés à Antsahabe ou livrés chez vous dès aujourd'hui.
-                </p>
-            </div>
-
-            
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-                
-                
-                <div class="group bg-pixy-50 rounded-3xl overflow-hidden border border-pixy-100 hover:border-pixy-300 transition-all hover:shadow-md hover:-translate-y-1 flex flex-col">
-                    <div class="relative aspect-square overflow-hidden bg-pixy-100">
-                        <img src="https://japonify.fr/cdn/shop/files/eventail-japonais-cadeau-fan-japon-femme-japonify-1_535x.jpg?v=1754756880"
-                             alt="Éventail Aesthetic"
-                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                    </div>
-                    <div class="p-5 flex-1 flex flex-col">
-                        <h3 class="font-serif font-semibold text-lg text-pixy-dark">Éventail Aesthetic</h3>
-                        <p class="text-xs text-pixy-dark/65 mt-1 mb-4">Design pliant élégant, parfait pour rester chic et au frais.</p>
-                        <div class="mt-auto">
-                            <span class="text-lg font-bold text-pixy-500">15.000 Ar</span>
-                        </div>
-                    </div>
-                </div>
-
-                
-                <div class="group bg-pixy-50 rounded-3xl overflow-hidden border border-pixy-100 hover:border-pixy-300 transition-all hover:shadow-md hover:-translate-y-1 flex flex-col">
-                    <div class="relative aspect-square overflow-hidden bg-pixy-100">
-                        <img src="https://www.datocms-assets.com/24108/1777058359-sif-jakobs-jewellery-necklace-selene-necklace-sj-n2711.jpg?auto=format%2Cenhance%2Ccompress&crop=focalpoint&fit=crop&h=1200&w=1200"
-                             alt="Collier avec pendentif argenté"
-                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                    </div>
-                    <div class="p-5 flex-1 flex flex-col">
-                        <h3 class="font-serif font-semibold text-lg text-pixy-dark">Collier en Titanium</h3>
-                        <p class="text-xs text-pixy-dark/65 mt-1 mb-4">Ne noircit pas, résistant à l'eau, finition délicate et tendance.</p>
-                        <div class="mt-auto">
-                            <span class="text-lg font-bold text-pixy-500">10.000 Ar</span>
-                        </div>
-                    </div>
-                </div>
-
-                
-                <div class="group bg-pixy-50 rounded-3xl overflow-hidden border border-pixy-100 hover:border-pixy-300 transition-all hover:shadow-md hover:-translate-y-1 flex flex-col">
-                    <div class="relative aspect-square overflow-hidden bg-pixy-100">
-                        <img src="https://fashionalley.co.in/image/cache/catalog/1778496512121.jpg-600x600.jpeg"
-                             alt="Pince à cheveux aesthetic"
-                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                    </div>
-                    <div class="p-5 flex-1 flex flex-col">
-                        <h3 class="font-serif font-semibold text-lg text-pixy-dark">Pince à Cheveux Cute</h3>
-                        <p class="text-xs text-pixy-dark/65 mt-1 mb-4">Accessoire capillaire doux et solide pour toutes vos coiffures.</p>
-                        <div class="mt-auto">
-                            <span class="text-lg font-bold text-pixy-500">8.000 Ar</span>
-                        </div>
-                    </div>
-                </div>
-
-                
-                <div class="group bg-pixy-50 rounded-3xl overflow-hidden border border-pixy-100 hover:border-pixy-300 transition-all hover:shadow-md hover:-translate-y-1 flex flex-col">
-                    <div class="relative aspect-square overflow-hidden bg-pixy-100">
-                        <img src="https://image.rakuten.co.jp/kobe-s/cabinet/itempic2717/zak-96267_1.jpg"
-                             alt="Miroir de poche pastel"
-                             class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
-                    </div>
-                    <div class="p-5 flex-1 flex flex-col">
-                        <h3 class="font-serif font-semibold text-lg text-pixy-dark">Miroir de Poche Pastel</h3>
-                        <p class="text-xs text-pixy-dark/65 mt-1 mb-4">Format compact idéal pour le sac à main et les retouches rapides.</p>
-                        <div class="mt-auto">
-                            <span class="text-lg font-bold text-pixy-500">12.000 Ar</span>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    
-    <section id="pinduoduo" class="py-16 sm:py-20 bg-pixy-50 relative overflow-hidden reveal">
-        <div class="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-                
-                
-                <div class="lg:col-span-5 flex justify-center order-2 lg:order-1">
-                    <div class="relative mx-auto w-[280px] sm:w-[300px] bg-neutral-900 rounded-[2.8rem] p-3 shadow-2xl border-4 border-neutral-800">
-                        
-                        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-28 h-5 bg-neutral-900 rounded-b-2xl z-20"></div>
-                        
-                        
-                        <div class="bg-gray-50 rounded-[2.2rem] overflow-hidden h-[540px] flex flex-col">
-                            
-                            <div class="bg-pdd-red text-white px-4 pt-7 pb-3">
-                                <div class="flex items-center justify-between mb-2">
-                                    <span class="font-bold text-sm tracking-wide">拼多多 Pinduoduo</span>
-                                    <span class="text-[10px] bg-white/20 px-2 py-0.5 rounded-full">Import Mada</span>
-                                </div>
-                                <div class="bg-white rounded-full px-3 py-1.5 flex items-center gap-2 text-gray-400 text-xs">
-                                    <i data-lucide="search" class="w-3.5 h-3.5"></i>
-                                    <span>Rechercher un article...</span>
-                                </div>
-                            </div>
-
-                            
-                            <div class="flex gap-2 px-3 py-2 bg-white border-b border-gray-100 text-[10px] font-medium text-gray-600 overflow-hidden">
-                                <span class="text-pdd-red font-bold border-b-2 border-pdd-red pb-0.5">Tout</span>
-                                <span>Mode</span>
-                                <span>Bijoux</span>
-                                <span>Déco</span>
-                                <span>Tech</span>
-                            </div>
-
-                            
-                            <div class="p-3 grid grid-cols-2 gap-2.5 flex-1 overflow-hidden">
-                                <div class="bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
-                                    <div class="h-24 bg-pink-50 flex items-center justify-center text-2xl">🎀</div>
-                                    <div class="p-2">
-                                        <p class="text-[10px] text-gray-700 font-medium line-clamp-1">Sac épaule aesthetic</p>
-                                        <p class="text-xs font-bold text-pdd-red mt-0.5">Sur devis</p>
-                                    </div>
-                                </div>
-                                <div class="bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
-                                    <div class="h-24 bg-amber-50 flex items-center justify-center text-2xl">💍</div>
-                                    <div class="p-2">
-                                        <p class="text-[10px] text-gray-700 font-medium line-clamp-1">Bagues Titanium</p>
-                                        <p class="text-xs font-bold text-pdd-red mt-0.5">Sur devis</p>
-                                    </div>
-                                </div>
-                                <div class="bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
-                                    <div class="h-24 bg-purple-50 flex items-center justify-center text-2xl">🎧</div>
-                                    <div class="p-2">
-                                        <p class="text-[10px] text-gray-700 font-medium line-clamp-1">Coque AirPods cute</p>
-                                        <p class="text-xs font-bold text-pdd-red mt-0.5">Sur devis</p>
-                                    </div>
-                                </div>
-                                <div class="bg-white rounded-xl overflow-hidden shadow-sm border border-gray-100">
-                                    <div class="h-24 bg-emerald-50 flex items-center justify-center text-2xl">🕯️</div>
-                                    <div class="p-2">
-                                        <p class="text-[10px] text-gray-700 font-medium line-clamp-1">Déco bureau pastel</p>
-                                        <p class="text-xs font-bold text-pdd-red mt-0.5">Sur devis</p>
-                                    </div>
-                                </div>
-                            </div>
-
-                            
-                            <div class="bg-white border-t border-gray-200 px-3 py-2.5 flex items-center justify-between">
-                                <span class="text-[10px] text-gray-500">1 ¥ = 1.000 Ar</span>
-                                <a href="https://web.facebook.com/pixymdg" target="_blank" rel="noopener noreferrer"
-                                   class="bg-pdd-red text-white text-[10px] font-semibold px-3 py-1.5 rounded-full hover:bg-red-700 transition-colors">
-                                    Commander
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                
-                <div class="lg:col-span-7 order-1 lg:order-2">
-                    <div class="inline-flex items-center gap-2 bg-pdd-light text-pdd-red text-xs font-semibold px-3.5 py-1.5 rounded-full mb-4">
-                        <i data-lucide="globe" class="w-3.5 h-3.5"></i>
-                        <span>Taux simple : 1 ¥ = 1.000 Ar</span>
-                    </div>
-                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-pixy-dark mb-5">
-                        Commandez <span class="text-pdd-red">tout ce que vous voulez</span> sur Pinduoduo
-                    </h2>
-                    <p class="text-base text-pixy-dark/75 leading-relaxed mb-8">
-                        Chez <strong>Pixy MDG</strong>, <strong>tous les types d’articles sont pris en charge</strong> ! Vêtements, chaussures, accessoires de mode, coques de téléphone, papeterie, décoration de chambre ou petits gadgets : nous nous occupons de tout de la commande jusqu'à Antananarivo.
-                    </p>
-
-                    
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">
-                        <div class="bg-white p-5 rounded-2xl border border-pixy-100 shadow-sm hover:-translate-y-1 transition-transform">
-                            <span class="w-8 h-8 rounded-full bg-pixy-100 text-pixy-500 font-bold text-sm flex items-center justify-center mb-3">1</span>
-                            <h3 class="font-semibold text-sm text-pixy-dark mb-1">Choisissez votre article</h3>
-                            <p class="text-xs text-pixy-dark/65">Sur Pinduoduo ou simplement via une photo/modèle qui vous plaît.</p>
-                        </div>
-                        <div class="bg-white p-5 rounded-2xl border border-pixy-100 shadow-sm hover:-translate-y-1 transition-transform">
-                            <span class="w-8 h-8 rounded-full bg-pixy-100 text-pixy-500 font-bold text-sm flex items-center justify-center mb-3">2</span>
-                            <h3 class="font-semibold text-sm text-pixy-dark mb-1">Envoyez le lien ou la photo</h3>
-                            <p class="text-xs text-pixy-dark/65">Partagez le lien Pinduoduo ou la capture sur notre page Facebook.</p>
-                        </div>
-                        <div class="bg-white p-5 rounded-2xl border border-pixy-100 shadow-sm hover:-translate-y-1 transition-transform">
-                            <span class="w-8 h-8 rounded-full bg-pixy-100 text-pixy-500 font-bold text-sm flex items-center justify-center mb-3">3</span>
-                            <h3 class="font-semibold text-sm text-pixy-dark mb-1">Acompte de 50%</h3>
-                            <p class="text-xs text-pixy-dark/65">Validez votre commande avec un acompte de 50%. Nous passons l'achat immédiatement.</p>
-                        </div>
-                        <div class="bg-white p-5 rounded-2xl border border-pixy-100 shadow-sm hover:-translate-y-1 transition-transform">
-                            <span class="w-8 h-8 rounded-full bg-pixy-100 text-pixy-500 font-bold text-sm flex items-center justify-center mb-3">4</span>
-                            <h3 class="font-semibold text-sm text-pixy-dark mb-1">Réception (2 à 3 sem.)</h3>
-                            <p class="text-xs text-pixy-dark/65">Nous vous prévenons dès l'arrivée pour le retrait ou la livraison.</p>
-                        </div>
-                    </div>
-
-                    <a href="https://web.facebook.com/pixymdg" target="_blank" rel="noopener noreferrer"
-                       class="inline-flex items-center gap-2 bg-pixy-400 hover:bg-pixy-500 text-white font-medium px-7 py-3.5 rounded-full shadow-md hover:-translate-y-0.5 transition-all">
-                        <i data-lucide="send" class="w-4 h-4"></i>
-                        <span>Commander sur notre page Facebook</span>
-                    </a>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    
-    <section id="modalites" class="py-16 sm:py-20 bg-white border-t border-pixy-100 reveal">
-        <div class="max-w-5xl mx-auto px-6 sm:px-12 lg:px-20">
-            <div class="text-center mb-10">
-                <span class="text-xs font-semibold uppercase tracking-widest text-pixy-400">Transparence & Confiance</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-pixy-dark mt-2">Modalités & Conditions de commande</h2>
-                <p class="text-sm text-pixy-dark/70 mt-3 max-w-2xl mx-auto">
-                    Pour une expérience shopping sereine et sans surprise, voici les règles simples de nos commandes.
-                </p>
-            </div>
-
-            <div class="bg-pixy-50 rounded-[2rem] p-6 sm:p-10 border border-pixy-200/70 shadow-sm space-y-6">
-                
-                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                    
-                    <div class="flex gap-4">
-                        <div class="w-10 h-10 rounded-2xl bg-white border border-pixy-200 flex items-center justify-center text-pixy-500 shrink-0 shadow-sm">
-                            <i data-lucide="link" class="w-5 h-5"></i>
-                        </div>
-                        <div>
-                            <h3 class="font-semibold text-pixy-dark mb-1">1. Comment commander ?</h3>
-                            <p class="text-sm text-pixy-dark/75 leading-relaxed">
-                                Envoyez-nous simplement le <strong>lien Pinduoduo</strong> ou une <strong>photo du modèle</strong> que vous souhaitez acheter sur notre page Facebook (tous types d'articles acceptés, <strong>1 ¥ = 1.000 Ar</strong>).
-                            </p>
-                        </div>
-                    </div>
-
-                    
-                    <div class="flex gap-4">
-                        <div class="w-10 h-10 rounded-2xl bg-white border border-pixy-200 flex items-center justify-center text-pixy-500 shrink-0 shadow-sm">
-                            <i data-lucide="wallet" class="w-5 h-5"></i>
-                        </div>
-                        <div>
-                            <h3 class="font-semibold text-pixy-dark mb-1">2. Validation & Paiement</h3>
-                            <p class="text-sm text-pixy-dark/75 leading-relaxed">
-                                Un <strong>acompte obligatoire de 50%</strong> est requis pour valider votre commande. Le solde restant (50%) est réglé lors de la récupération ou de la livraison.
-                            </p>
-                        </div>
-                    </div>
-
-                    
-                    <div class="flex gap-4">
-                        <div class="w-10 h-10 rounded-2xl bg-white border border-pixy-200 flex items-center justify-center text-pixy-500 shrink-0 shadow-sm">
-                            <i data-lucide="shield-alert" class="w-5 h-5"></i>
-                        </div>
-                        <div>
-                            <h3 class="font-semibold text-pixy-dark mb-1">3. Politique d'annulation</h3>
-                            <p class="text-sm text-pixy-dark/75 leading-relaxed">
-                                Une fois la commande confirmée et lancée, l’acompte est <strong>non remboursable</strong>. Merci de bien vérifier la taille, la couleur et le modèle avant validation.
-                            </p>
-                        </div>
-                    </div>
-
-                    
-                    <div class="flex gap-4">
-                        <div class="w-10 h-10 rounded-2xl bg-white border border-pixy-200 flex items-center justify-center text-pixy-500 shrink-0 shadow-sm">
-                            <i data-lucide="clock" class="w-5 h-5"></i>
-                        </div>
-                        <div>
-                            <h3 class="font-semibold text-pixy-dark mb-1">4. Délai & Suivi</h3>
-                            <p class="text-sm text-pixy-dark/75 leading-relaxed">
-                                Le temps d'attente estimé est de <strong>2 à 3 semaines</strong>. Nous vous tiendrons personnellement informé(e) par message dès que vos articles seront disponibles..
-                            </p>
-                        </div>
-                    </div>
-                </div>
-
-                
-                <div class="bg-white/90 rounded-2xl p-4 border border-pixy-200 flex items-start sm:items-center gap-3 text-sm text-pixy-dark/80">
-                    <span class="text-lg">💡</span>
-                    <p>
-                        <strong>Bon à savoir :</strong> En cas de rupture de stock chez le fournisseur avant l’expédition, nous vous proposons un article équivalent ou le remboursement intégral de votre acompte.
-                    </p>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    
-    <section id="livraison" class="py-16 sm:py-20 bg-pixy-50 reveal">
-        <div class="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20">
-            <div class="text-center mb-10">
-                <span class="text-xs font-semibold uppercase tracking-widest text-pixy-400">Où nous trouver</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-pixy-dark mt-2">Livraison & Point de retrait</h2>
-                <p class="text-sm text-pixy-dark/70 mt-3 max-w-2xl mx-auto">
-                    Choisissez l'option qui vous convient le mieux pour récupérer vos articles à Antananarivo.
-                </p>
-            </div>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
-                
-                
-                <div class="bg-white rounded-3xl p-8 border border-pixy-200/70 shadow-sm hover:-translate-y-1 transition-transform flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-2xl bg-pixy-100 flex items-center justify-center text-pixy-500 mb-5">
-                            <i data-lucide="map-pin" class="w-6 h-6"></i>
-                        </div>
-                        <h3 class="font-serif text-2xl font-bold text-pixy-dark mb-3">Point de récupération</h3>
-                        <p class="text-sm text-pixy-dark/75 leading-relaxed mb-4">
-                            Vous pouvez récupérer vos articles en stock ou vos commandes arrivées directement à notre point de retrait sans frais de livraison :
-                        </p>
-                        <div class="bg-pixy-50 rounded-2xl p-4 border border-pixy-200 text-sm font-medium text-pixy-dark">
-                            📍 Arrêt FISA Antsahabe<br>
-                            <span class="text-xs font-normal text-pixy-dark/70">Près de la Fondation Raoul Follereau, Antananarivo</span>
-                        </div>
-                    </div>
-                </div>
-
-                
-                <div class="bg-white rounded-3xl p-8 border border-pixy-200/70 shadow-sm hover:-translate-y-1 transition-transform flex flex-col justify-between">
-                    <div>
-                        <div class="w-12 h-12 rounded-2xl bg-pixy-100 flex items-center justify-center text-pixy-500 mb-5">
-                            <i data-lucide="truck" class="w-6 h-6"></i>
-                        </div>
-                        <h3 class="font-serif text-2xl font-bold text-pixy-dark mb-3">Livraison à domicile</h3>
-                        <p class="text-sm text-pixy-dark/75 leading-relaxed mb-4">
-                            Pas le temps de vous déplacer ? Nous livrons vos colis rapidement à l'adresse de votre choix :
-                        </p>
-                        <div class="bg-pixy-50 rounded-2xl p-4 border border-pixy-200 text-sm font-medium text-pixy-dark">
-                            🛵 À partir de <strong>3.000 Ar</strong><br>
-                            <span class="text-xs font-normal text-pixy-dark/70">Antananarivo uniquement pour l'instant</span>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    
-    <footer class="bg-pixy-100 text-pixy-dark border-t border-pixy-200/80 py-10 sm:py-12">
-        <div class="max-w-7xl mx-auto px-6 sm:px-12 lg:px-20 flex flex-col md:flex-row items-center justify-between gap-6">
-            <div class="text-center md:text-left">
-                <p class="font-serif font-bold text-2xl tracking-wide text-pixy-500">PIXY MDG</p>
-                <p class="text-xs text-pixy-dark/70 mt-1">Aesthetic Accessories & Commandes Pinduoduo — Antananarivo</p>
-            </div>
-            <div class="flex items-center gap-4">
-                <a href="https://web.facebook.com/pixymdg" target="_blank" rel="noopener noreferrer"
-                   class="inline-flex items-center gap-2 bg-white hover:bg-pixy-50 text-pixy-dark border border-pixy-200 text-sm font-medium px-5 py-2.5 rounded-full shadow-sm hover:shadow-md transition-all">
-                    <i data-lucide="facebook" class="w-4 h-4 text-pixy-500"></i>
-                    <span>Page Facebook Pixy MDG</span>
-                </a>
-            </div>
-            <p class="text-xs text-pixy-dark/60">&copy; 2026 Pixy MDG. Tous droits réservés.</p>
-        </div>
-    </footer>
-
-    
-    <div id="order-modal" class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/50 backdrop-blur-sm p-4">
-        <div class="bg-white rounded-3xl max-w-md w-full p-6 sm:p-8 shadow-2xl border border-pixy-200 relative">
-            <button onclick="closeOrderModal()" class="absolute top-4 right-4 p-2 rounded-full text-pixy-dark/60 hover:bg-pixy-100 transition-colors" aria-label="Fermer">
-                <i data-lucide="x" class="w-5 h-5"></i>
-            </button>
-            <div class="w-12 h-12 rounded-2xl bg-pixy-100 flex items-center justify-center text-pixy-500 mb-4">
-                <i data-lucide="shopping-bag" class="w-6 h-6"></i>
-            </div>
-            <h3 class="font-serif text-2xl font-bold text-pixy-dark mb-1">Passer commande</h3>
-            <p class="text-xs text-pixy-dark/70 mb-4">Copiez ce message et envoyez-le sur notre page Facebook avec votre photo ou lien.</p>
-
-            <label class="block text-xs font-semibold text-pixy-dark mb-1.5">Article / Demande :</label>
-            <textarea id="order-message" rows="3" readonly
-                      class="w-full rounded-2xl border border-pixy-200 bg-pixy-50 p-3 text-sm text-pixy-dark focus:outline-none mb-4"></textarea>
-
-            <div class="flex flex-col sm:flex-row gap-3">
-                <button onclick="copyOrderMessage()"
-                        class="flex-1 inline-flex items-center justify-center gap-2 bg-pixy-dark hover:bg-pixy-dark/90 text-white text-sm font-medium py-3 px-4 rounded-full transition-colors">
-                    <i data-lucide="copy" class="w-4 h-4"></i>
-                    <span id="copy-btn-text">Copier le message</span>
-                </button>
-                <a href="https://web.facebook.com/pixymdg" target="_blank" rel="noopener noreferrer"
-                   class="flex-1 inline-flex items-center justify-center gap-2 bg-pixy-400 hover:bg-pixy-500 text-white text-sm font-medium py-3 px-4 rounded-full transition-colors">
-                    <i data-lucide="external-link" class="w-4 h-4"></i>
-                    <span>Ouvrir Facebook</span>
-                </a>
-            </div>
-        </div>
+      </div>
     </div>
 
-    <script>
-        lucide.createIcons();
-        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
-        const mobileMenu = document.getElementById('mobile-menu');
-        mobileMenuBtn.addEventListener('click', () => {
-            mobileMenu.classList.toggle('hidden');
-        });
-        const revealElements = document.querySelectorAll('.reveal');
-        const revealObserver = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('active');
-                    revealObserver.unobserve(entry.target);
-                }
-            });
-        }, { threshold: 0.12 });
+    <div id="mobile-menu" class="mobile-menu">
+    <a href="stock.html" class="mobile-menu__link">Articles en stock</a>
+    <a href="pinduoduo.html" class="mobile-menu__link">Commandes Pinduoduo</a>
+    <a href="terms.html" class="mobile-menu__link">Modalités & Conditions</a>
+    <a href="delivery.html" class="mobile-menu__link">Livraison &amp; Point de retrait</a>
+    </div>
+  </header>
 
-        revealElements.forEach(el => revealObserver.observe(el));
-        const orderModal = document.getElementById('order-modal');
-        const orderMessage = document.getElementById('order-message');
-        const copyBtnText = document.getElementById('copy-btn-text');
+  <main>
+    <section class="hero" id="accueil">
+      <div class="hero__blob hero__blob--top"></div>
+      <div class="hero__blob hero__blob--bottom"></div>
 
-        function openOrderModal(itemText) {
-            orderMessage.value = `Bonjour Pixy MDG ! Je souhaite commander / réserver : ${itemText}. Merci !`;
-            copyBtnText.textContent = 'Copier le message';
-            orderModal.classList.remove('hidden');
-        }
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <div class="hero__badge fade-in-up">
+            <span>🌸</span>
+            <span>Antananarivo, Madagascar • 1 ¥ = 1.000 Ar</span>
+          </div>
 
-        function closeOrderModal() {
-            orderModal.classList.add('hidden');
-        }
-        function copyOrderMessage() {
-            orderMessage.select();
-            orderMessage.setSelectionRange(0, 99999);
-            try {
-                document.execCommand('copy');
-                copyBtnText.textContent = 'Message copié !';
-                setTimeout(() => {
-                    copyBtnText.textContent = 'Copier le message';
-                }, 2000);
-            } catch (err) {
-                copyBtnText.textContent = 'Erreur de copie';
-            }
-        }
-        orderModal.addEventListener('click', (e) => {
-            if (e.target === orderModal) {
-                closeOrderModal();
-            }
-        });
-    </script>
+          <h1 class="hero__title fade-in-up fade-in-up--d150">
+            Tes petits détails <em>cute &amp; aesthetic</em> à petit prix à Mada.
+          </h1>
+
+          <p class="hero__text fade-in-up fade-in-up--d150">
+            Découvrez nos accessoires lifestyle disponibles immédiatement ou commandez <strong>n’importe quel article</strong> directement depuis <strong>Pinduoduo</strong> et sur photo !
+          </p>
+
+          <div class="hero__actions fade-in-up fade-in-up--d300">
+            <a href="stock.html" class="btn btn--dark btn--lg btn--lift">
+              <i data-lucide="sparkles" class="icon"></i>
+              <span>Voir le catalogue</span>
+            </a>
+            <a href="pinduoduo.html" class="btn btn--light btn--lg btn--lift">
+              <i data-lucide="smartphone" class="icon icon--pdd"></i>
+              <span>Commander sur Pinduoduo</span>
+            </a>
+          </div>
+
+          <div class="hero__stats fade-in-up fade-in-up--d300">
+            <div>
+              <p class="hero__stat-value">1 ¥</p>
+              <p class="hero__stat-label">= 1.000 Ar</p>
+            </div>
+            <div>
+              <p class="hero__stat-value">2-3 sem.</p>
+              <p class="hero__stat-label">Délai d'arrivée</p>
+            </div>
+            <div>
+              <p class="hero__stat-value">3.000 Ar</p>
+              <p class="hero__stat-label">Livraison Tana</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual fade-in-up fade-in-up--d300">
+          <div class="brand-card-wrap">
+            <div class="brand-card">
+              <div class="brand-card__inner">
+                <h2 class="brand-card__name">PIXY</h2>
+                <p class="brand-card__tagline">Aesthetic Accessories</p>
+                <p class="brand-card__country">MDG</p>
+                <div class="brand-card__note">Tous types d'articles pris en charge 🛍️</div>
+              </div>
+            </div>
+            <div class="pdd-badge">
+              <div class="pdd-badge__logo">拼</div>
+              <div>
+                <p class="pdd-badge__name">Pinduoduo</p>
+                <p class="pdd-badge__rate">1 ¥ = 1.000 Ar</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div>
+        <p class="site-footer__brand">PIXY MDG</p>
+        <p class="site-footer__baseline">Aesthetic Accessories &amp; Commandes Pinduoduo — Antananarivo</p>
+      </div>
+      <a href="https://web.facebook.com/pixymdg" target="_blank" rel="noopener noreferrer" class="btn btn--light">
+        <i data-lucide="facebook" class="icon site-footer__icon"></i>
+        <span>Page Facebook Pixy MDG</span>
+      </a>
+      <p class="site-footer__copy">&copy; 2026 Pixy MDG. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@0.468.0"></script>
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>
