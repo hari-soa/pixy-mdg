@@ -31,13 +31,13 @@
   color: var(--pixy-500);
 }
 .info-card__title { margin-bottom: .75rem; font-size: 1.5rem; font-weight: 700; }
-.info-card__text { margin-bottom: 1rem; font-size: .875rem; line-height: 1.65; color: var(--dark-75); }
+.info-card__text { margin-bottom: 1rem; font-size: 1rem; line-height: 1.65; color: var(--dark-75); }
 .info-card__highlight {
   padding: 1rem;
-  font-size: .875rem;
+  font-size: 1rem;
   font-weight: 500;
   background: var(--pixy-50);
   border: 1px solid var(--pixy-200);
   border-radius: 1rem;
 }
-.info-card__sub { font-size: .75rem; font-weight: 400; color: var(--dark-70); }
+.info-card__sub { font-size: .875rem; font-weight: 400; color: var(--dark-70); }
