@@ -2,6 +2,15 @@
 (function () {
   'use strict';
 
+  // On refresh, go back to the landing page instead of restoring the scroll position
+  var nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+  var isReload = nav ? nav.type === 'reload' : performance.navigation && performance.navigation.type === 1;
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  if (isReload) {
+    if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+    window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+  }
+
   // Lucide icons
   if (window.lucide) window.lucide.createIcons();
 
