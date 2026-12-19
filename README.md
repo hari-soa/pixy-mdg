@@ -1,49 +1,32 @@
-# PIXY MDG — Aesthetic Accessories
+# Pixy MDG — Aesthetic Accessories
 
-PIXY MDG is a storefront based in Antananarivo, Madagascar. The website showcases products available in local stock, explains how to place custom orders through Pinduoduo, and provides ordering, delivery, and pickup information.
+Static showcase website for Pixy MDG (Antananarivo, Madagascar): accessories in stock and custom Pinduoduo orders (1 ¥ = 1,000 Ar). The site content is in French.
 
-The customer-facing interface is in French. Source code, developer-facing text, and project documentation are in English.
+## Structure
 
-## Features
-
-- Brand landing page and responsive navigation.
-- Product catalogue for items available in Antananarivo.
-- Instructions for custom Pinduoduo orders.
-- Order terms, deposit requirements, and estimated delivery times.
-- Local delivery and pickup information.
-- Order modal with a pre-filled message customers can copy and send through Facebook.
-- Responsive layouts, hover effects, and scroll animations.
-- PIXY logo used in the header and as the browser favicon.
-
-## Repository structure
+One section = one page = one CSS file. Pages and styles are kept separate.
 
 ```
-.
-├── index.html
-├── README.md
+├── index.html          Home (hero)                 → assets/css/pages/home.css
+├── stock.html          Items in stock              → assets/css/pages/stock.css
+├── pinduoduo.html      Pinduoduo orders            → assets/css/pages/pinduoduo.css
+├── terms.html          Terms & conditions          → assets/css/pages/terms.css
+├── delivery.html       Delivery & pickup point     → assets/css/pages/delivery.css
 └── assets/
-    └── images/
-        └── logo.png
+    ├── css/
+    │   ├── base.css                 Design tokens, reset, buttons, utilities
+    │   ├── components/              header.css · footer.css · modal.css
+    │   └── pages/                   one file per page
+    ├── js/                          main.js (shared) · order-modal.js (stock page)
+    └── img/                         favicon.svg · products/*.svg
 ```
 
-The website is implemented in a single `index.html` file. It contains the page markup, styles, and client-side interactions. The logo is the only locally stored image asset; product photography and external libraries are loaded from their respective providers.
+## Development
 
-## Tech stack
+No build step: open `index.html` in a browser, or serve the folder (`python3 -m http.server`).
+Third-party assets are loaded from CDNs: Google Fonts (Inter, Playfair Display, Noto Sans SC) and Lucide icons.
 
-- HTML5
-- Tailwind CSS via CDN
-- CSS for custom styling, responsive layouts, and animations
-- Lucide icons
-- Google Fonts: Inter and Playfair Display
+## Conventions
 
-## Local development
-
-Open `index.html` in a browser, or serve the repository with any static HTTP server. No build step is currently required.
-
-## Contact and orders
-
-Facebook page: https://web.facebook.com/pixymdg
-
-## Deployment
-
-The website is deployed on [Vercel](https://vercel.com/).
+- Commits follow [Conventional Commits](https://www.conventionalcommits.org/), one modified file per commit.
+- Work happens directly on `main`.
