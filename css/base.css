@@ -71,7 +71,7 @@ h1, h2, h3 { font-family: var(--font-serif); }
 .section-head--center { text-align: center; }
 .eyebrow {
   display: block;
-  font-size: .75rem;
+  font-size: .8125rem;
   font-weight: 600;
   letter-spacing: .1em;
   text-transform: uppercase;
@@ -86,7 +86,7 @@ h1, h2, h3 { font-family: var(--font-serif); }
 .section-lead {
   margin: .75rem auto 0;
   max-width: 42rem;
-  font-size: .875rem;
+  font-size: 1rem;
   color: var(--dark-70);
 }
 @media (min-width: 640px) { .section-title { font-size: 2.25rem; } }
@@ -100,7 +100,7 @@ h1, h2, h3 { font-family: var(--font-serif); }
   padding: .625rem 1.25rem;
   border: 1px solid transparent;
   border-radius: 9999px;
-  font-size: .875rem;
+  font-size: 1rem;
   font-weight: 500;
   white-space: nowrap;
   box-shadow: var(--shadow-sm);
@@ -108,7 +108,7 @@ h1, h2, h3 { font-family: var(--font-serif); }
 }
 .btn:hover { box-shadow: var(--shadow-md); }
 .btn--lift:hover { transform: translateY(-2px); }
-.btn--lg { padding: .875rem 1.75rem; font-size: 1rem; }
+.btn--lg { padding: .875rem 1.75rem; font-size: 1.125rem; }
 /* Let long labels wrap on narrow screens instead of widening the layout */
 @media (max-width: 639px) {
   .btn { max-width: 100%; white-space: normal; text-align: center; }
