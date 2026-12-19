@@ -51,15 +51,15 @@
   color: var(--pixy-500);
 }
 .modal__title { margin-bottom: .25rem; font-size: 1.5rem; font-weight: 700; }
-.modal__hint { margin-bottom: 1rem; font-size: .75rem; color: var(--dark-70); }
-.modal__label { display: block; margin-bottom: .375rem; font-size: .75rem; font-weight: 600; }
+.modal__hint { margin-bottom: 1rem; font-size: .875rem; color: var(--dark-70); }
+.modal__label { display: block; margin-bottom: .375rem; font-size: .875rem; font-weight: 600; }
 .modal__message {
   width: 100%;
   margin-bottom: 1rem;
   padding: .75rem;
   resize: none;
   font: inherit;
-  font-size: .875rem;
+  font-size: 1rem;
   color: var(--pixy-dark);
   background: var(--pixy-50);
   border: 1px solid var(--pixy-200);
