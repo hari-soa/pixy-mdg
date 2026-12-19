@@ -1,0 +1,43 @@
+/* ==========================================================================
+   pages/delivery.css — "Delivery & pickup point" page
+   ========================================================================== */
+
+.delivery { background: var(--pixy-50); }
+
+.delivery__grid { display: grid; gap: 2.5rem; }
+@media (min-width: 768px) { .delivery__grid { grid-template-columns: repeat(2, 1fr); } }
+
+.info-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2rem;
+  background: #fff;
+  border: 1px solid rgba(241, 212, 214, .7);
+  border-radius: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  transition: transform .2s;
+}
+.info-card:hover { transform: translateY(-4px); }
+.info-card__icon {
+  width: 3rem;
+  height: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+  background: var(--pixy-100);
+  border-radius: 1rem;
+  color: var(--pixy-500);
+}
+.info-card__title { margin-bottom: .75rem; font-size: 1.5rem; font-weight: 700; }
+.info-card__text { margin-bottom: 1rem; font-size: .875rem; line-height: 1.65; color: var(--dark-75); }
+.info-card__highlight {
+  padding: 1rem;
+  font-size: .875rem;
+  font-weight: 500;
+  background: var(--pixy-50);
+  border: 1px solid var(--pixy-200);
+  border-radius: 1rem;
+}
+.info-card__sub { font-size: .75rem; font-weight: 400; color: var(--dark-70); }
