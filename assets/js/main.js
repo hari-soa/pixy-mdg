@@ -13,6 +13,13 @@
       var open = menu.classList.toggle('is-open');
       btn.setAttribute('aria-expanded', String(open));
     });
+    // Close the menu after tapping a link
+    menu.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () {
+        menu.classList.remove('is-open');
+        btn.setAttribute('aria-expanded', 'false');
+      });
+    });
   }
 
   // Reveal on scroll
