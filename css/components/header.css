@@ -57,14 +57,14 @@
 }
 .logo__tagline {
   margin-top: .25rem;
-  font-size: 9px;
+  font-size: .6875rem;
   letter-spacing: .22em;
   text-transform: uppercase;
   color: var(--dark-70);
 }
 
 /* Desktop navigation */
-.nav { display: none; align-items: center; gap: 2rem; font-size: .875rem; font-weight: 500; }
+.nav { display: none; align-items: center; gap: 2rem; font-size: 1rem; font-weight: 500; }
 .nav__link { color: var(--dark-80); transition: color .2s; }
 .nav__link:hover,
 .nav__link[aria-current="page"] { color: var(--pixy-500); }
@@ -100,7 +100,7 @@
 .mobile-menu__link {
   display: block;
   padding: .75rem 0;
-  font-size: .875rem;
+  font-size: 1rem;
   font-weight: 500;
   transition: color .2s;
 }
