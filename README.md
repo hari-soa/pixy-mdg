@@ -19,7 +19,7 @@ One page (`index.html`), one section = one CSS file. Page and styles are kept se
 │       └── delivery.css            #delivery   Delivery & pickup point
 ├── js/                             main.js (menu, icons, reveal) · order-modal.js
 └── assets/
-    └── img/                        favicon.svg · pinduoduo-app.jpg · products/*.jpg
+    └── img/                        favicon.svg · pinduoduo-app.jpg · pinduoduo-logo.png · products/*.jpg
 ```
 
 ## Development
