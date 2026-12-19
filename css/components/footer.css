@@ -22,8 +22,8 @@
   letter-spacing: .025em;
   color: var(--pixy-500);
 }
-.site-footer__baseline { margin-top: .25rem; font-size: .75rem; color: var(--dark-70); }
-.site-footer__copy { font-size: .75rem; color: var(--dark-60); }
+.site-footer__baseline { margin-top: .25rem; font-size: .875rem; color: var(--dark-70); }
+.site-footer__copy { font-size: .875rem; color: var(--dark-60); }
 .site-footer__icon { color: var(--pixy-500); }
 @media (min-width: 768px) {
   .site-footer { padding-block: 3rem; }
