@@ -8,17 +8,17 @@ One page (`index.html`), one section = one CSS file. Page and styles are kept se
 
 ```
 ├── index.html                      Single page, sections in order:
+├── css/
+│   ├── base.css                    Design tokens, reset, buttons, utilities
+│   ├── components/                 header.css · footer.css · modal.css
+│   └── sections/
+│       ├── hero.css                #home       Hero
+│       ├── stock.css               #stock      Items in stock
+│       ├── pinduoduo.css           #pinduoduo  Pinduoduo orders (phone mockup)
+│       ├── terms.css               #terms      Terms & conditions
+│       └── delivery.css            #delivery   Delivery & pickup point
+├── js/                             main.js (menu, icons, reveal) · order-modal.js
 └── assets/
-    ├── css/
-    │   ├── base.css                Design tokens, reset, buttons, utilities
-    │   ├── components/             header.css · footer.css · modal.css
-    │   └── sections/
-    │       ├── hero.css            #home       Hero
-    │       ├── stock.css           #stock      Items in stock
-    │       ├── pinduoduo.css       #pinduoduo  Pinduoduo orders (phone mockup)
-    │       ├── terms.css           #terms      Terms & conditions
-    │       └── delivery.css        #delivery   Delivery & pickup point
-    ├── js/                         main.js (menu, icons, reveal) · order-modal.js
     └── img/                        favicon.svg · products/*.svg
 ```
 
