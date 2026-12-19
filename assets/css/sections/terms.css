@@ -16,8 +16,8 @@
 }
 @media (min-width: 640px) { .terms__panel { padding: 2.5rem; } }
 
-.terms__grid { display: grid; gap: 1.5rem; }
-@media (min-width: 768px) { .terms__grid { grid-template-columns: repeat(2, 1fr); } }
+.terms__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
+@media (min-width: 768px) { .terms__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 .rule { display: flex; gap: 1rem; }
 .rule__icon {

@@ -37,10 +37,11 @@
   position: relative;
   z-index: 1;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 3rem;
   align-items: center;
 }
-@media (min-width: 1024px) { .hero__grid { grid-template-columns: 7fr 5fr; } }
+@media (min-width: 1024px) { .hero__grid { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); } }
 
 .hero__copy { text-align: center; }
 @media (min-width: 1024px) { .hero__copy { text-align: left; } }

@@ -4,8 +4,8 @@
 
 .delivery { background: var(--pixy-50); }
 
-.delivery__grid { display: grid; gap: 2.5rem; }
-@media (min-width: 768px) { .delivery__grid { grid-template-columns: repeat(2, 1fr); } }
+.delivery__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 2.5rem; }
+@media (min-width: 768px) { .delivery__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 .info-card {
   display: flex;
