@@ -34,14 +34,14 @@
   color: var(--pixy-500);
 }
 .rule__title { margin-bottom: .25rem; font-family: var(--font-sans); font-size: 1rem; font-weight: 600; }
-.rule__text { font-size: .875rem; line-height: 1.65; color: var(--dark-75); }
+.rule__text { font-size: 1rem; line-height: 1.65; color: var(--dark-75); }
 
 .terms__note {
   display: flex;
   align-items: flex-start;
   gap: .75rem;
   padding: 1rem;
-  font-size: .875rem;
+  font-size: 1rem;
   color: var(--dark-80);
   background: rgba(255, 255, 255, .9);
   border: 1px solid var(--pixy-200);
