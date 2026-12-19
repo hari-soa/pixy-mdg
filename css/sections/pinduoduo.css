@@ -66,6 +66,7 @@
 }
 
 /* ---------- Page content ---------- */
+.pdd__logo { width: auto; height: 2.75rem; margin-bottom: 1.25rem; }
 .pdd__tag {
   display: inline-flex;
   align-items: center;
