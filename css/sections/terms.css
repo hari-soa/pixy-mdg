@@ -2,7 +2,7 @@
    sections/terms.css — "Terms & order conditions" section
    ========================================================================== */
 
-.terms { background: #fff; border-top: 1px solid var(--pixy-100); }
+.terms { background: var(--white); border-top: 1px solid var(--pixy-100); }
 
 .terms__panel {
   display: flex;
@@ -10,42 +10,32 @@
   gap: 1.5rem;
   padding: 1.5rem;
   background: var(--pixy-50);
-  border: 1px solid rgba(241, 212, 214, .7);
-  border-radius: 2rem;
-  box-shadow: var(--shadow-sm);
+  border-radius: var(--radius-xl);
 }
 @media (min-width: 640px) { .terms__panel { padding: 2.5rem; } }
 
-.terms__grid { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
-@media (min-width: 768px) { .terms__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.terms__grid { gap: 1.5rem; }
 
 .rule { display: flex; gap: 1rem; }
 .rule__icon {
   width: 2.5rem;
   height: 2.5rem;
   flex-shrink: 0;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: #fff;
+  background: var(--white);
   border: 1px solid var(--pixy-200);
-  border-radius: 1rem;
+  border-radius: var(--radius-md);
   box-shadow: var(--shadow-sm);
   color: var(--pixy-500);
 }
-.rule__title { margin-bottom: .25rem; font-family: var(--font-sans); font-size: 1rem; font-weight: 600; }
-.rule__text { font-size: 1rem; line-height: 1.65; color: var(--dark-75); }
+.rule__title { margin-bottom: .25rem; font-family: var(--font-sans); font-size: var(--fs-base); font-weight: 600; }
 
 .terms__note {
   display: flex;
   align-items: flex-start;
   gap: .75rem;
   padding: 1rem;
-  font-size: 1rem;
+  font-size: var(--fs-base);
   color: var(--dark-80);
-  background: rgba(255, 255, 255, .9);
-  border: 1px solid var(--pixy-200);
-  border-radius: 1rem;
 }
-.terms__note-emoji { font-size: 1.125rem; }
+.terms__note-emoji { font-size: var(--fs-lg); }
 @media (min-width: 640px) { .terms__note { align-items: center; } }
