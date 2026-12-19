@@ -40,6 +40,7 @@ body {
   font-family: var(--font-sans);
   line-height: 1.5;
   -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
 }
 main { flex: 1; }
 /* Keep anchored sections clear of the sticky header */
