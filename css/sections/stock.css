@@ -3,7 +3,7 @@
    ========================================================================== */
 
 .stock {
-  background: #fff;
+  background: var(--white);
   border-block: 1px solid var(--pixy-100);
 }
 
@@ -13,14 +13,12 @@
   gap: 1.5rem;
   margin-bottom: 2.5rem;
 }
-.stock__intro { max-width: 28rem; font-size: 1rem; color: var(--dark-70); }
+.stock__intro { max-width: 28rem; font-size: var(--fs-base); color: var(--dark-70); }
 @media (min-width: 768px) {
   .stock__head { flex-direction: row; align-items: flex-end; justify-content: space-between; }
 }
 
-.product-grid { display: grid; gap: 1.5rem; grid-template-columns: minmax(0, 1fr); }
-@media (min-width: 640px)  { .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (min-width: 1024px) { .product-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.product-grid { gap: 1.5rem; }
 
 .product-card {
   display: flex;
@@ -28,13 +26,12 @@
   overflow: hidden;
   background: var(--pixy-50);
   border: 1px solid var(--pixy-100);
-  border-radius: 1.5rem;
+  border-radius: var(--radius-lg);
   transition: border-color .2s, box-shadow .2s, transform .2s;
 }
 .product-card:hover {
   border-color: var(--pixy-300);
   box-shadow: var(--shadow-md);
-  transform: translateY(-4px);
 }
 .product-card__media { aspect-ratio: 1 / 1; overflow: hidden; background: var(--pixy-100); }
 .product-card__media img {
@@ -46,8 +43,8 @@
 .product-card:hover .product-card__media img { transform: scale(1.05); }
 
 .product-card__body { display: flex; flex: 1; flex-direction: column; padding: 1.25rem; }
-.product-card__title { font-size: 1.125rem; font-weight: 600; }
-.product-card__desc { margin: .25rem 0 1rem; font-size: .875rem; color: var(--dark-65); }
+.product-card__title { font-size: var(--fs-lg); font-weight: 600; }
+.product-card__desc { margin: .25rem 0 1rem; font-size: var(--fs-sm); color: var(--dark-65); }
 .product-card__footer {
   display: flex;
   align-items: center;
@@ -55,15 +52,15 @@
   gap: .5rem;
   margin-top: auto;
 }
-.product-card__price { font-size: 1.125rem; font-weight: 700; color: var(--pixy-500); }
+.product-card__price { font-size: var(--fs-lg); font-weight: 700; color: var(--pixy-500); }
 .product-card__btn {
   padding: .4rem .9rem;
-  font-size: .875rem;
+  font-size: var(--fs-sm);
   font-weight: 600;
   color: var(--pixy-600);
-  background: #fff;
+  background: var(--white);
   border: 1px solid var(--pixy-200);
-  border-radius: 9999px;
+  border-radius: var(--radius-pill);
   transition: background-color .2s, color .2s;
 }
-.product-card__btn:hover { background: var(--pixy-400); border-color: var(--pixy-400); color: #fff; }
+.product-card__btn:hover { background: var(--pixy-400); border-color: var(--pixy-400); color: var(--white); }
