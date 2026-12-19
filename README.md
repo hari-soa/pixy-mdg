@@ -2,6 +2,10 @@
 
 Single-page showcase website for Pixy MDG (Antananarivo, Madagascar): accessories in stock and custom Pinduoduo orders (1 ¥ = 1,000 Ar). The site content is in French.
 
+## Preview
+
+![Home page — desktop](docs/screenshots/home-desktop.png)
+
 ## Structure
 
 One page (`index.html`), one section = one CSS file. Page and styles are kept separate.
