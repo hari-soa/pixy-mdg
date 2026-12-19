@@ -1,0 +1,51 @@
+/* ==========================================================================
+   pages/terms.css — "Terms & order conditions" page
+   ========================================================================== */
+
+.terms { background: #fff; border-top: 1px solid var(--pixy-100); }
+
+.terms__panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background: var(--pixy-50);
+  border: 1px solid rgba(241, 212, 214, .7);
+  border-radius: 2rem;
+  box-shadow: var(--shadow-sm);
+}
+@media (min-width: 640px) { .terms__panel { padding: 2.5rem; } }
+
+.terms__grid { display: grid; gap: 1.5rem; }
+@media (min-width: 768px) { .terms__grid { grid-template-columns: repeat(2, 1fr); } }
+
+.rule { display: flex; gap: 1rem; }
+.rule__icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border: 1px solid var(--pixy-200);
+  border-radius: 1rem;
+  box-shadow: var(--shadow-sm);
+  color: var(--pixy-500);
+}
+.rule__title { margin-bottom: .25rem; font-family: var(--font-sans); font-size: 1rem; font-weight: 600; }
+.rule__text { font-size: .875rem; line-height: 1.65; color: var(--dark-75); }
+
+.terms__note {
+  display: flex;
+  align-items: flex-start;
+  gap: .75rem;
+  padding: 1rem;
+  font-size: .875rem;
+  color: var(--dark-80);
+  background: rgba(255, 255, 255, .9);
+  border: 1px solid var(--pixy-200);
+  border-radius: 1rem;
+}
+.terms__note-emoji { font-size: 1.125rem; }
+@media (min-width: 640px) { .terms__note { align-items: center; } }
