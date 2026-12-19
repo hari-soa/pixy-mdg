@@ -1,0 +1,71 @@
+/* ==========================================================================
+   components/modal.css — "Place an order" modal
+   ========================================================================== */
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  background: rgba(0, 0, 0, .5);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+}
+.modal.is-open { display: flex; }
+
+.modal__card {
+  position: relative;
+  width: 100%;
+  max-width: 28rem;
+  padding: 1.5rem;
+  background: #fff;
+  border: 1px solid var(--pixy-200);
+  border-radius: 1.5rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, .35);
+}
+@media (min-width: 640px) { .modal__card { padding: 2rem; } }
+
+.modal__close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  padding: .5rem;
+  border-radius: 9999px;
+  color: var(--dark-60);
+  transition: background-color .2s;
+}
+.modal__close:hover { background: var(--pixy-100); }
+
+.modal__icon {
+  width: 3rem;
+  height: 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+  border-radius: 1rem;
+  background: var(--pixy-100);
+  color: var(--pixy-500);
+}
+.modal__title { margin-bottom: .25rem; font-size: 1.5rem; font-weight: 700; }
+.modal__hint { margin-bottom: 1rem; font-size: .75rem; color: var(--dark-70); }
+.modal__label { display: block; margin-bottom: .375rem; font-size: .75rem; font-weight: 600; }
+.modal__message {
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: .75rem;
+  resize: none;
+  font: inherit;
+  font-size: .875rem;
+  color: var(--pixy-dark);
+  background: var(--pixy-50);
+  border: 1px solid var(--pixy-200);
+  border-radius: 1rem;
+}
+.modal__message:focus { outline: none; }
+.modal__actions { display: flex; flex-direction: column; gap: .75rem; }
+.modal__actions .btn { flex: 1; padding-block: .75rem; }
+@media (min-width: 640px) { .modal__actions { flex-direction: row; } }
