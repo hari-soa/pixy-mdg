@@ -5,7 +5,7 @@
 .site-footer {
   padding-block: 2.5rem;
   background: var(--pixy-100);
-  border-top: 1px solid rgba(241, 212, 214, .8);
+  border-top: 1px solid var(--border-soft);
 }
 .site-footer__inner {
   display: flex;
@@ -17,13 +17,13 @@
 }
 .site-footer__brand {
   font-family: var(--font-serif);
-  font-size: 1.5rem;
+  font-size: var(--fs-xl);
   font-weight: 700;
   letter-spacing: .025em;
   color: var(--pixy-500);
 }
-.site-footer__baseline { margin-top: .25rem; font-size: .875rem; color: var(--dark-70); }
-.site-footer__copy { font-size: .875rem; color: var(--dark-60); }
+.site-footer__baseline { margin-top: .25rem; font-size: var(--fs-sm); color: var(--dark-70); }
+.site-footer__copy { font-size: var(--fs-sm); color: var(--dark-60); }
 .site-footer__icon { color: var(--pixy-500); }
 @media (min-width: 768px) {
   .site-footer { padding-block: 3rem; }
