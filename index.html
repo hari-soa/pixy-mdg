@@ -12,13 +12,18 @@
   <link rel="stylesheet" href="assets/css/base.css">
   <link rel="stylesheet" href="assets/css/components/header.css">
   <link rel="stylesheet" href="assets/css/components/footer.css">
-  <link rel="stylesheet" href="assets/css/pages/home.css">
+  <link rel="stylesheet" href="assets/css/components/modal.css">
+  <link rel="stylesheet" href="assets/css/sections/hero.css">
+  <link rel="stylesheet" href="assets/css/sections/stock.css">
+  <link rel="stylesheet" href="assets/css/sections/pinduoduo.css">
+  <link rel="stylesheet" href="assets/css/sections/terms.css">
+  <link rel="stylesheet" href="assets/css/sections/delivery.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container">
       <div class="site-header__bar">
-        <a href="index.html" class="logo" aria-label="Pixy MDG — accueil">
+        <a href="#home" class="logo" aria-label="Pixy MDG — accueil">
           <span class="logo__mark">P</span>
           <span class="logo__text">
             <span class="logo__name">PIXY</span>
@@ -27,10 +32,10 @@
         </a>
 
         <nav class="nav" aria-label="Navigation principale">
-        <a href="stock.html" class="nav__link">En Stock</a>
-        <a href="pinduoduo.html" class="nav__link">Commandes Pinduoduo</a>
-        <a href="terms.html" class="nav__link">Modalités</a>
-        <a href="delivery.html" class="nav__link">Livraison &amp; Retrait</a>
+        <a href="#stock" class="nav__link">En Stock</a>
+        <a href="#pinduoduo" class="nav__link">Commandes Pinduoduo</a>
+        <a href="#terms" class="nav__link">Modalités</a>
+        <a href="#delivery" class="nav__link">Livraison &amp; Retrait</a>
         </nav>
 
         <div class="site-header__actions">
@@ -47,15 +52,15 @@
     </div>
 
     <div id="mobile-menu" class="mobile-menu">
-    <a href="stock.html" class="mobile-menu__link">Articles en stock</a>
-    <a href="pinduoduo.html" class="mobile-menu__link">Commandes Pinduoduo</a>
-    <a href="terms.html" class="mobile-menu__link">Modalités & Conditions</a>
-    <a href="delivery.html" class="mobile-menu__link">Livraison &amp; Point de retrait</a>
+    <a href="#stock" class="mobile-menu__link">Articles en stock</a>
+    <a href="#pinduoduo" class="mobile-menu__link">Commandes Pinduoduo</a>
+    <a href="#terms" class="mobile-menu__link">Modalités & Conditions</a>
+    <a href="#delivery" class="mobile-menu__link">Livraison &amp; Point de retrait</a>
     </div>
   </header>
 
   <main>
-    <section class="hero" id="accueil">
+    <section class="hero" id="home">
       <div class="hero__blob hero__blob--top"></div>
       <div class="hero__blob hero__blob--bottom"></div>
 
@@ -75,11 +80,11 @@
           </p>
 
           <div class="hero__actions fade-in-up fade-in-up--d300">
-            <a href="stock.html" class="btn btn--dark btn--lg btn--lift">
+            <a href="#stock" class="btn btn--dark btn--lg btn--lift">
               <i data-lucide="sparkles" class="icon"></i>
               <span>Voir le catalogue</span>
             </a>
-            <a href="pinduoduo.html" class="btn btn--light btn--lg btn--lift">
+            <a href="#pinduoduo" class="btn btn--light btn--lg btn--lift">
               <i data-lucide="smartphone" class="icon icon--pdd"></i>
               <span>Commander sur Pinduoduo</span>
             </a>
@@ -122,7 +127,311 @@
         </div>
       </div>
     </section>
-  </main>
+  
+    <section class="section stock reveal" id="stock">
+      <div class="container">
+        <div class="stock__head">
+          <div>
+            <span class="eyebrow">Stock à Antananarivo</span>
+            <h2 class="section-title">Disponibles immédiatement</h2>
+          </div>
+          <p class="stock__intro">
+            Pas besoin d'attendre ! Ces articles sont prêts à être récupérés à Antsahabe ou livrés chez vous dès aujourd'hui.
+          </p>
+        </div>
+
+        <div class="product-grid">
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/img/products/folding-fan.svg" alt="Éventail pliant aesthetic rose pastel" width="600" height="600" loading="lazy">
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Éventail Aesthetic</h3>
+            <p class="product-card__desc">Design pliant élégant, parfait pour rester chic et au frais.</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">15.000 Ar</span>
+              <button type="button" class="product-card__btn" data-order="Éventail Aesthetic">Réserver</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/img/products/titanium-necklace.svg" alt="Collier en titanium avec pendentif cœur" width="600" height="600" loading="lazy">
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Collier en Titanium</h3>
+            <p class="product-card__desc">Ne noircit pas, résistant à l'eau, finition délicate et tendance.</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">10.000 Ar</span>
+              <button type="button" class="product-card__btn" data-order="Collier en Titanium">Réserver</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/img/products/hair-claw.svg" alt="Pince à cheveux rose avec noeud" width="600" height="600" loading="lazy">
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Pince à Cheveux Cute</h3>
+            <p class="product-card__desc">Accessoire capillaire doux et solide pour toutes vos coiffures.</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">8.000 Ar</span>
+              <button type="button" class="product-card__btn" data-order="Pince à Cheveux Cute">Réserver</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__media">
+            <img src="assets/img/products/pocket-mirror.svg" alt="Miroir de poche rond rose pastel" width="600" height="600" loading="lazy">
+          </div>
+          <div class="product-card__body">
+            <h3 class="product-card__title">Miroir de Poche Pastel</h3>
+            <p class="product-card__desc">Format compact idéal pour le sac à main et les retouches rapides.</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">12.000 Ar</span>
+              <button type="button" class="product-card__btn" data-order="Miroir de Poche Pastel">Réserver</button>
+            </div>
+          </div>
+        </article>
+
+        </div>
+      </div>
+    </section>
+  
+    <section class="section pdd reveal" id="pinduoduo">
+      <div class="container pdd__grid">
+
+        <div class="pdd__device">
+          <div class="phone">
+            <div class="phone__notch"></div>
+            <div class="pdd-app" lang="zh-CN" aria-label="Illustration de l'interface de l'application Pinduoduo">
+              <div class="pdd-app__top">
+                <div class="pdd-app__status">
+                  <span>9:41</span>
+                  <span class="pdd-app__status-icons">
+                    <i data-lucide="signal"></i><i data-lucide="wifi"></i><i data-lucide="battery-full"></i>
+                  </span>
+                </div>
+                <div class="pdd-app__search">
+                  <i data-lucide="search"></i>
+                  <span class="pdd-app__search-text">夏日小饰品 新款</span>
+                  <i data-lucide="camera"></i>
+                  <span class="pdd-app__search-btn">搜索</span>
+                </div>
+                <div class="pdd-app__tabs">
+                  <span class="pdd-app__tab--active">推荐</span>
+                  <span>食品</span><span>水果</span><span>女装</span><span>美妆</span><span>百货</span>
+                </div>
+              </div>
+
+              <div class="pdd-app__shortcuts">
+                <div class="pdd-shortcut"><span class="pdd-shortcut__icon pdd-shortcut__icon--green">买</span>多多买菜</div>
+                <div class="pdd-shortcut"><span class="pdd-shortcut__icon pdd-shortcut__icon--red">补</span>百亿补贴</div>
+                <div class="pdd-shortcut"><span class="pdd-shortcut__icon pdd-shortcut__icon--orange">9.9</span>9.9特卖</div>
+                <div class="pdd-shortcut"><span class="pdd-shortcut__icon pdd-shortcut__icon--blue">充</span>充值中心</div>
+                <div class="pdd-shortcut"><span class="pdd-shortcut__icon pdd-shortcut__icon--yellow">券</span>领券</div>
+              </div>
+
+              <div class="pdd-app__feed">
+            <div class="pdd-item">
+              <div class="pdd-item__img"><img src="assets/img/products/folding-fan.svg" alt="" loading="lazy"></div>
+              <div class="pdd-item__body">
+                <p class="pdd-item__title">国风折扇女夏季便携随身小扇子古风复古</p>
+                <span class="pdd-item__tag pdd-item__tag--fill">百亿补贴</span>
+                <div class="pdd-item__row">
+                  <span class="pdd-item__price">¥<b>9.9</b></span>
+                  <span class="pdd-item__sold">已拼2.3万件</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pdd-item">
+              <div class="pdd-item__img"><img src="assets/img/products/titanium-necklace.svg" alt="" loading="lazy"></div>
+              <div class="pdd-item__body">
+                <p class="pdd-item__title">纯钛项链女不掉色简约爱心锁骨链</p>
+                <span class="pdd-item__tag">包邮</span>
+                <div class="pdd-item__row">
+                  <span class="pdd-item__price">¥<b>15.8</b></span>
+                  <span class="pdd-item__sold">已拼1.1万件</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pdd-item">
+              <div class="pdd-item__img"><img src="assets/img/products/hair-claw.svg" alt="" loading="lazy"></div>
+              <div class="pdd-item__body">
+                <p class="pdd-item__title">少女可爱蝴蝶结抓夹大号发夹鲨鱼夹</p>
+                <span class="pdd-item__tag pdd-item__tag--fill">百亿补贴</span>
+                <div class="pdd-item__row">
+                  <span class="pdd-item__price">¥<b>3.9</b></span>
+                  <span class="pdd-item__sold">已拼5.6万件</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="pdd-item">
+              <div class="pdd-item__img"><img src="assets/img/products/pocket-mirror.svg" alt="" loading="lazy"></div>
+              <div class="pdd-item__body">
+                <p class="pdd-item__title">随身小镜子圆形折叠便携化妆镜</p>
+                <span class="pdd-item__tag">包邮</span>
+                <div class="pdd-item__row">
+                  <span class="pdd-item__price">¥<b>5.9</b></span>
+                  <span class="pdd-item__sold">已拼3.2万件</span>
+                </div>
+              </div>
+            </div>
+
+              </div>
+
+              <div class="pdd-app__nav">
+                <div class="pdd-nav-item pdd-nav-item--active"><i data-lucide="house"></i>首页</div>
+                <div class="pdd-nav-item"><i data-lucide="flame"></i>推荐</div>
+                <div class="pdd-nav-item"><i data-lucide="circle-play"></i>多多视频</div>
+                <div class="pdd-nav-item"><i data-lucide="message-circle"></i>聊天</div>
+                <div class="pdd-nav-item"><i data-lucide="user-round"></i>个人中心</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="pdd__caption">
+            <span class="pdd__rate-pill">1 ¥ = 1.000 Ar</span>
+            <p>Illustration de l'interface Pinduoduo. Les prix en ¥ sont donnés à titre d'exemple.</p>
+          </div>
+        </div>
+
+        <div class="pdd__content">
+          <div class="pdd__tag">
+            <i data-lucide="globe" class="icon"></i>
+            <span>Taux simple : 1 ¥ = 1.000 Ar</span>
+          </div>
+          <h2 class="pdd__title">Commandez <span>tout ce que vous voulez</span> sur Pinduoduo</h2>
+          <p class="pdd__lead">
+            Chez <strong>Pixy MDG</strong>, <strong>tous les types d’articles sont pris en charge</strong> ! Vêtements, chaussures, accessoires de mode, coques de téléphone, papeterie, décoration de chambre ou petits gadgets : nous nous occupons de tout de la commande jusqu'à Antananarivo.
+          </p>
+
+          <div class="steps">
+            <div class="step">
+              <span class="step__num">1</span>
+              <h3 class="step__title">Choisissez votre article</h3>
+              <p class="step__text">Sur Pinduoduo ou simplement via une photo/modèle qui vous plaît.</p>
+            </div>
+            <div class="step">
+              <span class="step__num">2</span>
+              <h3 class="step__title">Envoyez le lien ou la photo</h3>
+              <p class="step__text">Partagez le lien Pinduoduo ou la capture sur notre page Facebook.</p>
+            </div>
+            <div class="step">
+              <span class="step__num">3</span>
+              <h3 class="step__title">Acompte de 50%</h3>
+              <p class="step__text">Validez votre commande avec un acompte de 50%. Nous passons l'achat immédiatement.</p>
+            </div>
+            <div class="step">
+              <span class="step__num">4</span>
+              <h3 class="step__title">Réception (2 à 3 sem.)</h3>
+              <p class="step__text">Nous vous prévenons dès l'arrivée pour le retrait ou la livraison.</p>
+            </div>
+          </div>
+
+          <a href="https://web.facebook.com/pixymdg" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--lg btn--lift">
+            <i data-lucide="send" class="icon"></i>
+            <span>Commander sur notre page Facebook</span>
+          </a>
+        </div>
+
+      </div>
+    </section>
+  
+    <section class="section terms reveal" id="terms">
+      <div class="container container--narrow">
+        <div class="section-head section-head--center">
+          <span class="eyebrow">Transparence &amp; Confiance</span>
+          <h2 class="section-title">Modalités &amp; Conditions de commande</h2>
+          <p class="section-lead">Pour une expérience shopping sereine et sans surprise, voici les règles simples de nos commandes.</p>
+        </div>
+
+        <div class="terms__panel">
+          <div class="terms__grid">
+          <div class="rule">
+            <div class="rule__icon"><i data-lucide="link" class="icon icon--md"></i></div>
+            <div>
+              <h3 class="rule__title">1. Comment commander ?</h3>
+              <p class="rule__text">Envoyez-nous simplement le <strong>lien Pinduoduo</strong> ou une <strong>photo du modèle</strong> que vous souhaitez acheter sur notre page Facebook (tous types d'articles acceptés, <strong>1 ¥ = 1.000 Ar</strong>).</p>
+            </div>
+          </div>
+
+          <div class="rule">
+            <div class="rule__icon"><i data-lucide="wallet" class="icon icon--md"></i></div>
+            <div>
+              <h3 class="rule__title">2. Validation &amp; Paiement</h3>
+              <p class="rule__text">Un <strong>acompte obligatoire de 50%</strong> est requis pour valider votre commande. Le solde restant (50%) est réglé lors de la récupération ou de la livraison.</p>
+            </div>
+          </div>
+
+          <div class="rule">
+            <div class="rule__icon"><i data-lucide="shield-alert" class="icon icon--md"></i></div>
+            <div>
+              <h3 class="rule__title">3. Politique d'annulation</h3>
+              <p class="rule__text">Une fois la commande confirmée et lancée, l’acompte est <strong>non remboursable</strong>. Merci de bien vérifier la taille, la couleur et le modèle avant validation.</p>
+            </div>
+          </div>
+
+          <div class="rule">
+            <div class="rule__icon"><i data-lucide="clock" class="icon icon--md"></i></div>
+            <div>
+              <h3 class="rule__title">4. Délai &amp; Suivi</h3>
+              <p class="rule__text">Le temps d'attente estimé est de <strong>2 à 3 semaines</strong>. Nous vous tiendrons personnellement informé(e) par message dès que vos articles seront disponibles 😊.</p>
+            </div>
+          </div>
+
+          </div>
+
+          <div class="terms__note">
+            <span class="terms__note-emoji">💡</span>
+            <p><strong>Bon à savoir :</strong> En cas de rupture de stock chez le fournisseur avant l’expédition, nous vous proposons un article équivalent ou le remboursement intégral de votre acompte.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+    <section class="section delivery reveal" id="delivery">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <span class="eyebrow">Où nous trouver</span>
+          <h2 class="section-title">Livraison &amp; Point de retrait</h2>
+          <p class="section-lead">Choisissez l'option qui vous convient le mieux pour récupérer vos articles à Antananarivo.</p>
+        </div>
+
+        <div class="delivery__grid">
+          <article class="info-card">
+            <div>
+              <div class="info-card__icon"><i data-lucide="map-pin" class="icon icon--lg"></i></div>
+              <h2 class="info-card__title">Point de récupération</h2>
+              <p class="info-card__text">Vous pouvez récupérer vos articles en stock ou vos commandes arrivées directement à notre point de retrait sans frais de livraison :</p>
+              <div class="info-card__highlight">
+                📍 Arrêt FISA Antsahabe<br>
+                <span class="info-card__sub">Près de la Fondation Raoul Follereau, Antananarivo</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="info-card">
+            <div>
+              <div class="info-card__icon"><i data-lucide="truck" class="icon icon--lg"></i></div>
+              <h2 class="info-card__title">Livraison à domicile</h2>
+              <p class="info-card__text">Pas le temps de vous déplacer ? Nous livrons vos colis rapidement à l'adresse de votre choix :</p>
+              <div class="info-card__highlight">
+                🛵 À partir de <strong>3.000 Ar</strong><br>
+                <span class="info-card__sub">Antananarivo uniquement pour l'instant</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    </main>
 
   <footer class="site-footer">
     <div class="container site-footer__inner">
@@ -138,7 +447,33 @@
     </div>
   </footer>
 
+  <div id="order-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="order-title">
+    <div class="modal__card">
+      <button type="button" class="modal__close" data-modal-close aria-label="Fermer">
+        <i data-lucide="x" class="icon icon--md"></i>
+      </button>
+      <div class="modal__icon"><i data-lucide="shopping-bag" class="icon icon--lg"></i></div>
+      <h2 id="order-title" class="modal__title">Passer commande</h2>
+      <p class="modal__hint">Copiez ce message et envoyez-le sur notre page Facebook avec votre photo ou lien.</p>
+
+      <label class="modal__label" for="order-message">Article / Demande :</label>
+      <textarea id="order-message" class="modal__message" rows="3" readonly></textarea>
+
+      <div class="modal__actions">
+        <button type="button" id="copy-btn" class="btn btn--dark">
+          <i data-lucide="copy" class="icon"></i>
+          <span id="copy-btn-text">Copier le message</span>
+        </button>
+        <a href="https://web.facebook.com/pixymdg" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+          <i data-lucide="external-link" class="icon"></i>
+          <span>Ouvrir Facebook</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
   <script src="https://unpkg.com/lucide@0.468.0"></script>
   <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/order-modal.js" defer></script>
 </body>
 </html>
