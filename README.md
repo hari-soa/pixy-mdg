@@ -1,24 +1,25 @@
 # Pixy MDG — Aesthetic Accessories
 
-Static showcase website for Pixy MDG (Antananarivo, Madagascar): accessories in stock and custom Pinduoduo orders (1 ¥ = 1,000 Ar). The site content is in French.
+Single-page showcase website for Pixy MDG (Antananarivo, Madagascar): accessories in stock and custom Pinduoduo orders (1 ¥ = 1,000 Ar). The site content is in French.
 
 ## Structure
 
-One section = one page = one CSS file. Pages and styles are kept separate.
+One page (`index.html`), one section = one CSS file. Page and styles are kept separate.
 
 ```
-├── index.html          Home (hero)                 → assets/css/pages/home.css
-├── stock.html          Items in stock              → assets/css/pages/stock.css
-├── pinduoduo.html      Pinduoduo orders            → assets/css/pages/pinduoduo.css
-├── terms.html          Terms & conditions          → assets/css/pages/terms.css
-├── delivery.html       Delivery & pickup point     → assets/css/pages/delivery.css
+├── index.html                      Single page, sections in order:
 └── assets/
     ├── css/
-    │   ├── base.css                 Design tokens, reset, buttons, utilities
-    │   ├── components/              header.css · footer.css · modal.css
-    │   └── pages/                   one file per page
-    ├── js/                          main.js (shared) · order-modal.js (stock page)
-    └── img/                         favicon.svg · products/*.svg
+    │   ├── base.css                Design tokens, reset, buttons, utilities
+    │   ├── components/             header.css · footer.css · modal.css
+    │   └── sections/
+    │       ├── hero.css            #home       Hero
+    │       ├── stock.css           #stock      Items in stock
+    │       ├── pinduoduo.css       #pinduoduo  Pinduoduo orders (phone mockup)
+    │       ├── terms.css           #terms      Terms & conditions
+    │       └── delivery.css        #delivery   Delivery & pickup point
+    ├── js/                         main.js (menu, icons, reveal) · order-modal.js
+    └── img/                        favicon.svg · products/*.svg
 ```
 
 ## Development
