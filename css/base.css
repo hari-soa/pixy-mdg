@@ -2,37 +2,48 @@
    base.css — Design tokens, reset, typography, shared primitives
    ========================================================================== */
 
+@font-face { font-family: 'Fraunces'; src: url('../assets/fonts/frauncesSemiBold.ttf') format('truetype'); font-weight: 500 700; font-display: swap; }
+@font-face { font-family: 'Fraunces'; src: url('../assets/fonts/frauncesItalic.ttf') format('truetype'); font-weight: 500 700; font-style: italic; font-display: swap; }
+@font-face { font-family: 'DM Sans'; src: url('../assets/fonts/dmSansRegular.ttf') format('truetype'); font-weight: 300 400; font-display: swap; }
+@font-face { font-family: 'DM Sans'; src: url('../assets/fonts/dmSansMedium.ttf') format('truetype'); font-weight: 500 600; font-display: swap; }
+@font-face { font-family: 'DM Sans'; src: url('../assets/fonts/dmSansBold.ttf') format('truetype'); font-weight: 700 800; font-display: swap; }
+
 :root {
-  --pixy-50: #FCF5F5;
-  --pixy-100: #F7E7E8;
-  --pixy-200: #F1D4D6;
-  --pixy-300: #E7B6B9;
-  --pixy-400: #DB9297;
-  --pixy-500: #CC7379;
-  --pixy-600: #B85960;
-  --pixy-dark: #4A3B3C;
+  --pixy-50: #F6F1E6;
+  --pixy-100: #E5EEDE;
+  --pixy-200: #C3D6BD;
+  --pixy-300: #9FBB97;
+  --pixy-400: #3A6B5E;
+  --pixy-500: #2F5E52;
+  --pixy-600: #22463D;
+  --pixy-dark: #1E302C;
+  --sky: #BFD8E6;
+  --sky-soft: #E3EFF4;
+  --sand: #E9DCC0;
+  --butter: #F4E9BD;
   --pdd-red: #E02E24;
   --pdd-light: #FFF1F0;
-  --white: #fff;
-  --white-90: rgba(255, 255, 255, .9);
-  --pixy-50-90: rgba(252, 245, 245, .9);
-  --border-soft: rgba(241, 212, 214, .7);
+  --white: #FFFDF8;
+  --white-90: rgba(255, 253, 248, .9);
+  --pixy-50-90: rgba(255, 253, 248, .88);
+  --border-soft: rgba(195, 214, 189, .6);
   --phone-dark: #171717;
+  --blob: 42% 58% 63% 37% / 45% 40% 60% 55%;
 
-  --dark-60: rgba(74, 59, 60, .60);
-  --dark-65: rgba(74, 59, 60, .65);
-  --dark-70: rgba(74, 59, 60, .70);
-  --dark-75: rgba(74, 59, 60, .75);
-  --dark-80: rgba(74, 59, 60, .80);
-  --dark-90: rgba(74, 59, 60, .90);
+  --dark-60: rgba(30, 48, 44, .68);
+  --dark-65: rgba(30, 48, 44, .70);
+  --dark-70: rgba(30, 48, 44, .74);
+  --dark-75: rgba(30, 48, 44, .78);
+  --dark-80: rgba(30, 48, 44, .82);
+  --dark-90: rgba(30, 48, 44, .90);
 
-  --font-sans: 'Inter', system-ui, sans-serif;
-  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-serif: 'Fraunces', Georgia, serif;
 
-  --shadow-sm: 0 1px 2px rgba(74, 59, 60, .08);
-  --shadow-md: 0 6px 16px rgba(74, 59, 60, .10);
-  --shadow-xl: 0 25px 50px -12px rgba(74, 59, 60, .25);
-  --shadow-float: 0 10px 25px rgba(74, 59, 60, .15);
+  --shadow-sm: 0 1px 2px rgba(30, 48, 44, .08);
+  --shadow-md: 0 6px 16px rgba(30, 48, 44, .10);
+  --shadow-xl: 0 25px 50px -12px rgba(30, 48, 44, .25);
+  --shadow-float: 0 10px 25px rgba(30, 48, 44, .15);
   --shadow-modal: 0 25px 50px -12px rgba(0, 0, 0, .35);
   --overlay: rgba(0, 0, 0, .5);
 
@@ -42,10 +53,10 @@
   --fs-lg: 1.125rem;
   --fs-xl: 1.5rem;
 
-  --radius-sm: .75rem;
-  --radius-md: 1rem;
-  --radius-lg: 1.5rem;
-  --radius-xl: 2rem;
+  --radius-sm: 1rem;
+  --radius-md: 1.25rem;
+  --radius-lg: 1.75rem;
+  --radius-xl: 2.25rem;
   --radius-pill: 9999px;
 }
 
@@ -71,7 +82,24 @@ a { color: inherit; text-decoration: none; }
 button { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
 ::selection { background: var(--pixy-200); color: var(--pixy-dark); }
 
-h1, h2, h3 { font-family: var(--font-serif); }
+h1, h2, h3 { font-family: var(--font-serif); font-weight: 600; }
+
+/* Drifting pastel shapes behind the page */
+body { isolation: isolate; }
+body::before, body::after {
+  content: '';
+  position: fixed;
+  z-index: -1;
+  width: 24rem;
+  height: 24rem;
+  border-radius: var(--blob);
+  opacity: .45;
+  pointer-events: none;
+  animation: morph 18s ease-in-out infinite alternate;
+}
+body::before { top: 4rem; right: -12rem; background: var(--sky); }
+body::after { bottom: -10rem; left: -11rem; background: var(--pixy-200); animation-delay: -9s; }
+@keyframes morph { to { border-radius: 63% 37% 41% 59% / 55% 62% 38% 45%; rotate: 8deg; } }
 
 /* Layout */
 .container {
@@ -84,18 +112,17 @@ h1, h2, h3 { font-family: var(--font-serif); }
 @media (min-width: 640px)  { .container { padding-inline: 3rem; } }
 @media (min-width: 1024px) { .container { padding-inline: 5rem; } }
 
-.section { padding-block: 4rem; }
-@media (min-width: 640px) { .section { padding-block: 5rem; } }
+.section { padding-block: 2.5rem; }
+@media (min-width: 640px) { .section { padding-block: 3.5rem; } }
 
 /* Section headings */
-.section-head { margin-bottom: 2.5rem; }
+.section-head { margin-bottom: 1.75rem; }
 .section-head--center { text-align: center; }
 .eyebrow {
   display: block;
-  font-size: var(--fs-xs);
-  font-weight: 600;
-  letter-spacing: .1em;
-  text-transform: uppercase;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: var(--fs-base);
   color: var(--pixy-400);
 }
 .section-title, .pdd__title {
@@ -103,7 +130,16 @@ h1, h2, h3 { font-family: var(--font-serif); }
   font-weight: 700;
   line-height: 1.2;
 }
-.section-title { margin-top: .5rem; }
+.section-title { margin-top: .25rem; }
+.section-title::after {
+  content: '';
+  display: block;
+  width: 7rem;
+  height: .5rem;
+  margin-top: .25rem;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 8' preserveAspectRatio='none'%3E%3Cpath d='M0 4q7.5-5 15 0t15 0t15 0t15 0' fill='none' stroke='%23bfd8e6' stroke-width='2.5'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+}
+.section-head--center .section-title::after { margin-inline: auto; }
 .section-lead {
   margin: .75rem auto 0;
   max-width: 42rem;
@@ -158,6 +194,7 @@ h1, h2, h3 { font-family: var(--font-serif); }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .reveal { opacity: 1; transform: none; transition: none; }
+  *, *::before, *::after { animation: none !important; }
 }
 
 /* ==========================================================================
@@ -185,9 +222,9 @@ h1, h2, h3 { font-family: var(--font-serif); }
 .hero__text, .pdd__lead { font-size: var(--fs-base); line-height: 1.7; color: var(--dark-75); }
 
 /* Surfaces */
-.terms__panel, .info-card { border: 1px solid var(--border-soft); box-shadow: var(--shadow-sm); }
-.terms__note, .brand-card__note { background: var(--white-90); border: 1px solid var(--pixy-200); border-radius: var(--radius-md); }
-.info-card__highlight, .modal__message { background: var(--pixy-50); border: 1px solid var(--pixy-200); border-radius: var(--radius-md); }
+.terms__panel, .info-card { box-shadow: 0 10px 30px rgba(30, 48, 44, .07); }
+.terms__note, .brand-card__note { background: var(--butter); border-radius: var(--radius-md); }
+.info-card__highlight, .modal__message { background: var(--pixy-50); border: 1.5px dashed var(--pixy-200); border-radius: var(--radius-md); }
 
 /* Card hover lift */
 .step:hover, .info-card:hover, .product-card:hover { transform: translateY(-4px); }
