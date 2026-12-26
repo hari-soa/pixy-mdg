@@ -2,9 +2,7 @@
    sections/delivery.css — "Delivery & pickup point" section
    ========================================================================== */
 
-.delivery { background: var(--pixy-50); }
-
-.delivery__grid { gap: 2.5rem; }
+.delivery__grid { gap: 1.5rem; }
 
 .info-card {
   display: flex;
@@ -20,7 +18,8 @@
   height: 3rem;
   margin-bottom: 1.25rem;
   background: var(--pixy-100);
-  border-radius: var(--radius-md);
+  border-radius: var(--blob);
+  animation: morph 8s ease-in-out infinite alternate;
   color: var(--pixy-500);
 }
 .info-card__title { margin-bottom: .75rem; font-size: var(--fs-xl); font-weight: 700; }
@@ -31,3 +30,14 @@
   font-weight: 500;
 }
 .info-card__sub { font-size: var(--fs-sm); font-weight: 400; color: var(--dark-70); }
+
+/* Hand-drawn icons, coloured by the surrounding text */
+.doodle {
+  width: 1.9rem;
+  height: 1.9rem;
+  background: currentColor;
+  -webkit-mask: var(--doodle) center / contain no-repeat;
+  mask: var(--doodle) center / contain no-repeat;
+}
+.doodle--bag { --doodle: url('../../assets/img/drawings/bag.svg'); }
+.doodle--scooter { --doodle: url('../../assets/img/drawings/scooter.svg'); }
