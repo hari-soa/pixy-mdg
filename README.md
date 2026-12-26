@@ -6,6 +6,10 @@ Single-page showcase website for Pixy MDG (Antananarivo, Madagascar): accessorie
 
 ![Home page — desktop](docs/screenshots/home-desktop.png)
 
+## Design
+
+Same visual identity as the Pixy quote app: a soft magazine style with pastel sage, sky blue, beige and butter yellow (no pink), Fraunces for titles and DM Sans for text, a floating navigation bar, organic shapes, small hand-drawn illustrations and light animations (disabled when reduced motion is requested).
+
 ## Structure
 
 One page (`index.html`), one section = one CSS file. Page and styles are kept separate.
@@ -23,13 +27,17 @@ One page (`index.html`), one section = one CSS file. Page and styles are kept se
 │       └── delivery.css            #delivery   Delivery & pickup point
 ├── js/                             main.js (menu, icons, reveal) · order-modal.js
 └── assets/
-    └── img/                        favicon.ico/png · apple-touch-icon.png · pinduoduo-app.jpg · pinduoduo-logo.png · products/*.jpg
+    ├── fonts/                      Fraunces and DM Sans (self-hosted, OFL)
+    ├── images/                     logo.png
+    └── img/                        favicon.ico/png · apple-touch-icon.png · pinduoduo-app.jpg · pinduoduo-logo.png
+        ├── drawings/               parcel.svg · bag.svg · scooter.svg
+        └── products/               product photos
 ```
 
 ## Development
 
 No build step: open `index.html` in a browser, or serve the folder (`python3 -m http.server`).
-Third-party assets are loaded from CDNs: Google Fonts (Inter, Playfair Display, Noto Sans SC) and Lucide icons.
+Third-party assets are loaded from CDNs: Google Fonts (Noto Sans SC, for the Chinese character) and Lucide icons.
 
 ## Conventions
 
