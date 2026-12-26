@@ -22,8 +22,7 @@
   max-width: 28rem;
   padding: 1.5rem;
   background: var(--white);
-  border: 1px solid var(--pixy-200);
-  border-radius: var(--radius-lg);
+  border-radius: var(--radius-xl);
   box-shadow: var(--shadow-modal);
 }
 @media (min-width: 640px) { .modal__card { padding: 2rem; } }
