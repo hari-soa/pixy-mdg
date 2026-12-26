@@ -3,9 +3,9 @@
    ========================================================================== */
 
 .site-footer {
-  padding-block: 2.5rem;
+  padding-block: 2rem;
   background: var(--pixy-100);
-  border-top: 1px solid var(--border-soft);
+  border-radius: var(--radius-xl) var(--radius-xl) 0 0;
 }
 .site-footer__inner {
   display: flex;
@@ -26,6 +26,6 @@
 .site-footer__copy { font-size: var(--fs-sm); color: var(--dark-60); }
 .site-footer__icon { color: var(--pixy-500); }
 @media (min-width: 768px) {
-  .site-footer { padding-block: 3rem; }
+  .site-footer { padding-block: 2.25rem; }
   .site-footer__inner { flex-direction: row; text-align: left; }
 }
