@@ -116,8 +116,7 @@
   border-radius: 2.5rem;
 }
 .brand-card__art { width: 80%; height: auto; margin-bottom: .5rem; }
-.brand-card__name { font-size: 2.75rem; letter-spacing: .05em; color: var(--pixy-dark); }
-.brand-card__tagline { font-family: var(--font-serif); font-style: italic; font-size: var(--fs-base); color: var(--dark-75); }
+.brand-card__logo { width: 13rem; max-width: 100%; height: auto; margin-inline: auto; }
 .brand-card__country { margin-bottom: 1rem; font-family: var(--font-serif); font-size: var(--fs-xs); letter-spacing: .2em; color: var(--dark-60); }
 .brand-card__note {
   padding: .625rem 1.25rem;
