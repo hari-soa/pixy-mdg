@@ -5,12 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pixy MDG — Aesthetic Accessories &amp; Commandes Pinduoduo</title>
   <meta name="description" content="Accessoires cute &amp; aesthetic à Antananarivo : articles en stock et commandes Pinduoduo (1 ¥ = 1.000 Ar).">
+  <meta name="theme-color" content="#f6f1e6">
   <link rel="icon" href="assets/img/favicon.ico" sizes="48x48">
   <link rel="icon" type="image/png" href="assets/img/favicon.png" sizes="192x192">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/base.css">
   <link rel="stylesheet" href="css/components/header.css">
   <link rel="stylesheet" href="css/components/footer.css">
@@ -26,7 +27,7 @@
     <div class="container">
       <div class="site-header__bar">
         <a href="#home" class="logo" aria-label="Pixy MDG — accueil">
-          <span class="logo__mark"><img src="assets/images/logo.png" alt="" width="200" height="196"></span>
+          <span class="logo__mark"><img src="assets/images/logo.png" alt="" width="200" height="200"></span>
           <span class="logo__text">
             <span class="logo__name">PIXY</span>
             <span class="logo__tagline">Aesthetic Accessories</span>
@@ -63,13 +64,11 @@
 
   <main>
     <section class="hero" id="home">
-      <div class="hero__blob hero__blob--top"></div>
-      <div class="hero__blob hero__blob--bottom"></div>
 
       <div class="container hero__grid">
         <div class="hero__copy">
           <div class="hero__badge fade-in-up">
-            <span>🌸</span>
+            <span class="hero__spark" aria-hidden="true">✦</span>
             <span>Antananarivo, Madagascar • 1 ¥ = 1.000 Ar</span>
           </div>
 
@@ -112,6 +111,7 @@
           <div class="brand-card-wrap">
             <div class="brand-card">
               <div class="brand-card__inner">
+                <img class="brand-card__art" src="assets/img/drawings/parcel.svg" alt="" width="220" height="160">
                 <h2 class="brand-card__name">PIXY</h2>
                 <p class="brand-card__tagline">Aesthetic Accessories</p>
                 <p class="brand-card__country">MDG</p>
@@ -321,7 +321,7 @@
         <div class="delivery__grid">
           <article class="info-card">
             <div>
-              <div class="info-card__icon"><i data-lucide="map-pin" class="icon icon--lg"></i></div>
+              <div class="info-card__icon"><span class="doodle doodle--bag" aria-hidden="true"></span></div>
               <h2 class="info-card__title">Point de récupération</h2>
               <p class="info-card__text">Vous pouvez récupérer vos articles en stock ou vos commandes arrivées directement à notre point de retrait sans frais de livraison :</p>
               <div class="info-card__highlight">
@@ -333,7 +333,7 @@
 
           <article class="info-card">
             <div>
-              <div class="info-card__icon"><i data-lucide="truck" class="icon icon--lg"></i></div>
+              <div class="info-card__icon"><span class="doodle doodle--scooter" aria-hidden="true"></span></div>
               <h2 class="info-card__title">Livraison à domicile</h2>
               <p class="info-card__text">Pas le temps de vous déplacer ? Nous livrons vos colis rapidement à l'adresse de votre choix :</p>
               <div class="info-card__highlight">
