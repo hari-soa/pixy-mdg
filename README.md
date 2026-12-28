@@ -2,7 +2,7 @@
 
 The website of PIXY Aesthetic Accessories, in Antananarivo, Madagascar. It shows the accessories available in stock and explains how to order anything else from Pinduoduo, at 1 ¥ = 1 000 Ar.
 
-The website speaks French and works on phone and computer. Clients can request a quote directly on the site, or write to the [PIXY Facebook page](https://web.facebook.com/pixymdg).
+The website speaks French and works on phone and computer. Clients order by requesting a quote directly on the site; news and messages stay on the [PIXY Facebook page](https://web.facebook.com/pixymdg).
 
 ## What visitors find
 
