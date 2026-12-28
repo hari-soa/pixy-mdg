@@ -193,8 +193,7 @@
       form.querySelector('input[name="' + name + '"][value="' + state[name] + '"]').checked = true;
     });
     byId('quote-speed').hidden = state.mode !== 'air';
-    byId('quote-pickup').hidden = state.delivery !== 'pickup';
-    byId('quote-address-label').textContent = state.delivery === 'delivery' ? 'Adresse de livraison' : 'Adresse (facultatif)';
+    byId('quote-address').hidden = state.delivery !== 'delivery';
   }
 
   function fill() {
@@ -262,7 +261,7 @@
       submissionId: state.submissionId,
       clientName: state.clientName.trim(),
       clientContact: state.clientContact.trim(),
-      clientAddress: state.clientAddress.trim(),
+      clientAddress: state.delivery === 'delivery' ? state.clientAddress.trim() : '',
       facebookName: state.facebookName.trim(),
       facebookLink: normalizeFacebook(state.facebookLink),
       delivery: state.delivery,
