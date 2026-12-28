@@ -83,5 +83,4 @@
 .mobile-menu__link:hover,
 .mobile-menu__link[aria-current="page"] { color: var(--pixy-500); }
 
-.nav__link--quote { background: var(--butter); color: var(--pixy-dark); font: inherit; font-weight: 600; }
 button.mobile-menu__link { width: 100%; font: inherit; font-weight: 600; text-align: left; color: var(--pixy-500); }
