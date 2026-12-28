@@ -238,8 +238,8 @@
             </div>
             <div class="step">
               <span class="step__num">2</span>
-              <h3 class="step__title">Envoyez le lien ou la photo</h3>
-              <p class="step__text">Partagez le lien Pinduoduo ou la capture sur notre page Facebook.</p>
+              <h3 class="step__title">Envoyez votre demande</h3>
+              <p class="step__text">Sur ce site, avec « Demander un devis » : le lien Pinduoduo et vos captures.</p>
             </div>
             <div class="step">
               <span class="step__num">3</span>
@@ -253,14 +253,16 @@
             </div>
           </div>
 
-          <button type="button" class="btn btn--dark btn--lg btn--lift" data-quote>
-            <i data-lucide="clipboard-list" class="icon"></i>
-            <span>Demander un devis</span>
-          </button>
-          <a href="https://web.facebook.com/pixymdg" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--lg btn--lift">
-            <i data-lucide="send" class="icon"></i>
-            <span>Commander sur notre page Facebook</span>
-          </a>
+          <div class="pdd__actions">
+            <button type="button" class="btn btn--dark btn--lg btn--lift" data-quote>
+              <i data-lucide="clipboard-list" class="icon"></i>
+              <span>Demander un devis</span>
+            </button>
+            <a href="https://web.facebook.com/pixymdg" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--lg btn--lift">
+              <i data-lucide="send" class="icon"></i>
+              <span>Commander sur notre page Facebook</span>
+            </a>
+          </div>
         </div>
 
       </div>
@@ -280,7 +282,7 @@
             <div class="rule__icon"><i data-lucide="link" class="icon icon--md"></i></div>
             <div>
               <h3 class="rule__title">1. Comment commander ?</h3>
-              <p class="rule__text">Envoyez-nous simplement le <strong>lien Pinduoduo</strong> ou une <strong>photo du modèle</strong> que vous souhaitez acheter sur notre page Facebook (tous types d'articles acceptés, <strong>1 ¥ = 1.000 Ar</strong>).</p>
+              <p class="rule__text">Cliquez sur <strong>Demander un devis</strong> sur ce site, puis envoyez le <strong>lien Pinduoduo</strong> de chaque article avec vos <strong>captures</strong> (tous types d'articles acceptés, <strong>1 ¥ = 1.000 Ar</strong>).</p>
             </div>
           </div>
 
@@ -388,9 +390,8 @@
             <label class="quote__choice"><input type="radio" name="delivery" value="pickup"><span><i class="doodle doodle--bag" aria-hidden="true"></i>Récupération</span></label>
             <label class="quote__choice"><input type="radio" name="delivery" value="delivery"><span><i class="doodle doodle--scooter" aria-hidden="true"></i>Livraison</span></label>
           </div>
-          <p id="quote-pickup" class="quote__hint">Arrêt FISA Antsahabe, près de la Fondation Raoul Follereau.</p>
         </div>
-        <label><span class="quote__label" id="quote-address-label">Adresse</span><input name="clientAddress" class="quote__field" type="text" maxlength="200" autocomplete="street-address" placeholder="Quartier, repère"></label>
+        <label id="quote-address" hidden><span class="quote__label">Adresse de livraison</span><input name="clientAddress" class="quote__field" type="text" maxlength="200" autocomplete="street-address" placeholder="Quartier, repère"></label>
         <label><span class="quote__label">Nom de votre compte Facebook</span><input name="facebookName" class="quote__field" type="text" maxlength="80" placeholder="Comme affiché sur votre profil"></label>
         <label><span class="quote__label">Lien de votre profil (facultatif)</span><input name="facebookLink" class="quote__field" type="text" inputmode="url" maxlength="500" placeholder="facebook.com/votre.nom"></label>
       </section>
