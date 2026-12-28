@@ -28,7 +28,7 @@ Opened with **Demander un devis**, in four steps:
 
 | Step | The client gives |
 | --- | --- |
-| Vos informations | Name, contact, pickup or delivery, Facebook account name and optional profile link |
+| Vos informations | Name, contact, pickup or delivery (with the address), Facebook account name and optional profile link |
 | Expédition | Air (normal or express) or sea |
 | Vos articles | One link per item and up to 3 screenshots, up to 10 items |
 | Frais de devis | The fee is shown with where to pay it, then the transaction reference |
@@ -52,7 +52,7 @@ The fee and the payment number are set in the quote app, under **Paramètres**.
 
 ![Pinduoduo section](docs/screenshots/pinduoduo.png)
 
-Every type of item is accepted. The client chooses an item, sends its link or a photo on Facebook, pays a 50 % deposit and receives it 2 to 3 weeks later.
+Every type of item is accepted. The client chooses an item, sends its link and screenshots with the quote request form, pays a 50 % deposit and receives it 2 to 3 weeks later.
 
 ### Modalités (conditions)
 
@@ -60,7 +60,7 @@ Every type of item is accepted. The client chooses an item, sends its link or a 
 
 | Topic | Rule |
 | --- | --- |
-| How to order | Send the Pinduoduo link or a photo of the model |
+| How to order | Send the Pinduoduo links and screenshots with **Demander un devis** |
 | Payment | 50 % deposit to confirm, the rest at pickup or delivery |
 | Cancellation | The deposit is not refundable once the order is placed |
 | Delay | 2 to 3 weeks, the client is told when the items arrive |
