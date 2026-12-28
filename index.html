@@ -34,6 +34,7 @@
         </a>
 
         <nav class="nav" aria-label="Navigation principale">
+        <button type="button" class="nav__link nav__link--quote" data-quote>Devis</button>
         <a href="#stock" class="nav__link">En Stock</a>
         <a href="#pinduoduo" class="nav__link">Commandes Pinduoduo</a>
         <a href="#terms" class="nav__link">Modalités</a>
@@ -54,6 +55,7 @@
     </div>
 
     <div id="mobile-menu" class="mobile-menu">
+    <button type="button" class="mobile-menu__link" data-quote>Demander un devis</button>
     <a href="#stock" class="mobile-menu__link">Articles en stock</a>
     <a href="#pinduoduo" class="mobile-menu__link">Commandes Pinduoduo</a>
     <a href="#terms" class="mobile-menu__link">Modalités & Conditions</a>
@@ -80,6 +82,10 @@
           </p>
 
           <div class="hero__actions fade-in-up fade-in-up--d300">
+            <button type="button" class="btn btn--primary btn--lg btn--lift" data-quote>
+              <i data-lucide="clipboard-list" class="icon"></i>
+              <span>Demander un devis</span>
+            </button>
             <a href="#stock" class="btn btn--dark btn--lg btn--lift">
               <i data-lucide="sparkles" class="icon"></i>
               <span>Voir le catalogue</span>
@@ -247,6 +253,10 @@
             </div>
           </div>
 
+          <button type="button" class="btn btn--dark btn--lg btn--lift" data-quote>
+            <i data-lucide="clipboard-list" class="icon"></i>
+            <span>Demander un devis</span>
+          </button>
           <a href="https://web.facebook.com/pixymdg" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--lg btn--lift">
             <i data-lucide="send" class="icon"></i>
             <span>Commander sur notre page Facebook</span>
@@ -359,33 +369,94 @@
     </div>
   </footer>
 
-  <div id="order-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="order-title">
-    <div class="modal__card">
-      <button type="button" class="modal__close" data-modal-close aria-label="Fermer">
-        <i data-lucide="x" class="icon icon--md"></i>
-      </button>
-      <div class="modal__icon"><i data-lucide="shopping-bag" class="icon icon--lg"></i></div>
-      <h2 id="order-title" class="modal__title">Passer commande</h2>
-      <p class="modal__hint">Copiez ce message et envoyez-le sur notre page Facebook avec votre photo ou lien.</p>
-
-      <label class="modal__label" for="order-message">Article / Demande :</label>
-      <textarea id="order-message" class="modal__message" rows="3" readonly></textarea>
-
-      <div class="modal__actions">
-        <button type="button" id="copy-btn" class="btn btn--dark">
-          <i data-lucide="copy" class="icon"></i>
-          <span id="copy-btn-text">Copier le message</span>
-        </button>
-        <a href="https://web.facebook.com/pixymdg" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
-          <i data-lucide="external-link" class="icon"></i>
-          <span>Ouvrir Facebook</span>
-        </a>
-      </div>
+  <dialog id="quote-dialog" class="quote" aria-labelledby="quote-title">
+    <div class="quote__head">
+      <h2 id="quote-title" class="quote__title">Votre demande de <em>devis</em></h2>
+      <button type="button" class="quote__close" data-close aria-label="Fermer">×</button>
     </div>
-  </div>
+
+    <form id="quote-form" class="quote__body" novalidate>
+      <p id="quote-closed" class="quote__alert" hidden>Les demandes en ligne ne sont pas disponibles pour le moment. Écrivez-nous sur <a href="https://web.facebook.com/pixymdg" target="_blank" rel="noopener noreferrer"><strong>Facebook</strong></a>.</p>
+
+      <section class="quote__card">
+        <h3 class="quote__heading">1. Vos informations</h3>
+        <label><span class="quote__label">Nom</span><input name="clientName" class="quote__field" type="text" maxlength="80" autocomplete="name" placeholder="Jean Rakoto"></label>
+        <label><span class="quote__label">Contact</span><input name="clientContact" class="quote__field" type="tel" maxlength="80" autocomplete="tel" placeholder="034 00 000 00"></label>
+        <div>
+          <p class="quote__label">Remise du colis</p>
+          <div class="quote__choices">
+            <label class="quote__choice"><input type="radio" name="delivery" value="pickup"><span><i class="doodle doodle--bag" aria-hidden="true"></i>Récupération</span></label>
+            <label class="quote__choice"><input type="radio" name="delivery" value="delivery"><span><i class="doodle doodle--scooter" aria-hidden="true"></i>Livraison</span></label>
+          </div>
+          <p id="quote-pickup" class="quote__hint">Arrêt FISA Antsahabe, près de la Fondation Raoul Follereau.</p>
+        </div>
+        <label><span class="quote__label" id="quote-address-label">Adresse</span><input name="clientAddress" class="quote__field" type="text" maxlength="200" autocomplete="street-address" placeholder="Quartier, repère"></label>
+        <label><span class="quote__label">Nom de votre compte Facebook</span><input name="facebookName" class="quote__field" type="text" maxlength="80" placeholder="Comme affiché sur votre profil"></label>
+        <label><span class="quote__label">Lien de votre profil (facultatif)</span><input name="facebookLink" class="quote__field" type="text" inputmode="url" maxlength="500" placeholder="facebook.com/votre.nom"></label>
+      </section>
+
+      <section class="quote__card">
+        <h3 class="quote__heading">2. Expédition</h3>
+        <div class="quote__choices">
+          <label class="quote__choice"><input type="radio" name="mode" value="air"><span><i class="doodle doodle--plane" aria-hidden="true"></i>Aérien<small>Tarif au kg</small></span></label>
+          <label class="quote__choice"><input type="radio" name="mode" value="sea"><span><i class="doodle doodle--ship" aria-hidden="true"></i>Maritime<small>Tarif au m³</small></span></label>
+        </div>
+        <div id="quote-speed" class="quote__choices">
+          <label class="quote__choice"><input type="radio" name="speed" value="normal"><span>Normal<small>2 semaines</small></span></label>
+          <label class="quote__choice"><input type="radio" name="speed" value="express"><span>Express<small>1 semaine</small></span></label>
+        </div>
+      </section>
+
+      <h3 class="quote__heading quote__heading--items">3. Vos articles</h3>
+      <div id="quote-items" class="quote__list"></div>
+      <button type="button" id="quote-add-item" class="quote__add">+ Ajouter un article</button>
+
+      <section class="quote__card quote__card--pay">
+        <h3 class="quote__heading">4. Frais de devis</h3>
+        <p class="quote__fee" id="quote-fee">—</p>
+        <div id="quote-pay-steps">
+          <p>Payez ce montant à : <span id="quote-payment" class="quote__payment"></span></p>
+          <p class="quote__hint">Un formulaire = un devis = un frais. Nous vérifions la référence avant de préparer le devis.</p>
+        </div>
+        <label><span class="quote__label">Référence de la transaction</span><input name="transactionRef" class="quote__field" type="text" maxlength="60" autocomplete="off" placeholder="Reçue par SMS après le paiement"></label>
+      </section>
+
+      <p id="quote-error" class="quote__error" role="alert" hidden></p>
+      <button type="submit" id="quote-submit" class="btn btn--primary btn--lg quote__submit">Valider</button>
+    </form>
+
+    <div id="quote-success" class="quote__success" hidden>
+      <img src="assets/img/drawings/parcel.svg" alt="" width="220" height="160">
+      <h3 class="quote__heading">Demande envoyée</h3>
+      <p>Elle sera traitée d’ici 24h. Envoyez-nous sa référence sur Messenger pour recevoir votre devis :</p>
+      <p id="quote-reference" class="quote__reference"></p>
+      <button type="button" id="quote-copy" class="btn btn--light">Copier la référence</button>
+      <a href="https://m.me/pixymdg" target="_blank" rel="noopener noreferrer" class="btn btn--primary">Ouvrir Messenger</a>
+      <button type="button" class="quote__remove" data-close>Fermer</button>
+    </div>
+
+    <p id="quote-toast" class="quote__toast" role="status"></p>
+  </dialog>
+
+  <template id="quote-item-template">
+    <section class="quote__card">
+      <div class="quote__row">
+        <h4 class="quote__heading" data-title></h4>
+        <button type="button" class="quote__remove" data-remove>Retirer</button>
+      </div>
+      <label><span class="quote__label">Lien de l’article</span><input data-link class="quote__field" type="text" inputmode="url" maxlength="2000" placeholder="https://"></label>
+      <div>
+        <p class="quote__label">Captures des détails de la commande (3 max.)</p>
+        <div class="quote__thumbs" data-thumbs>
+          <label class="quote__picker" data-picker><span aria-hidden="true">＋</span>Capture<input type="file" accept="image/*" multiple aria-label="Ajouter une capture"></label>
+        </div>
+      </div>
+    </section>
+  </template>
 
   <script src="https://unpkg.com/lucide@0.468.0"></script>
   <script src="js/main.js" defer></script>
-  <script src="js/order-modal.js" defer></script>
+  <script src="js/config.js" defer></script>
+  <script src="js/quote-form.js" defer></script>
 </body>
 </html>
